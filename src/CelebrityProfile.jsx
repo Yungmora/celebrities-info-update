@@ -15,7 +15,11 @@ function CelebrityProfile({ celebrity, onBack }) {
       <div className="profile-header">
         <div className="profile-image">
           {celebrity.image ? (
-            <img src={celebrity.image} alt={celebrity.name} />
+            <img
+  src={celebrity.image}
+  alt={celebrity.name}
+  className={`celebrity-photo celebrity-photo-${celebrity.id}`}
+/>
           ) : (
             <div className="image-placeholder">
               {celebrity.stageName.charAt(0)}

@@ -1,3 +1,22 @@
+const celebrityImages = {
+  1: 'https://commons.wikimedia.org/wiki/Special:FilePath/Genevieve30.jpg',
+  2: 'https://commons.wikimedia.org/wiki/Special:FilePath/Actor%20in%20Gbomo%20Gbomo%20Express.png',
+  3: 'https://cdn.nollywoodgists.com/image/Y29udGVudC9jb250ZW50LzkyMjIwMjU1NTcyMl85MjIyMDI1OTQwNDFfc2NyZWVuX3Nob3RfMjAyNTA5MjJfYXRfOC4zOS4yNF9hbS5wbmd8NjYw.jpg',
+  4: 'https://commons.wikimedia.org/wiki/Special:FilePath/Pete-edochie.jpg',
+  5: 'https://commons.wikimedia.org/wiki/Special:FilePath/Davido%202024%20%28cropped%29.jpg',
+  6: 'https://commons.wikimedia.org/wiki/Special:FilePath/Burna%20Boy.jpg',
+  7: 'https://commons.wikimedia.org/wiki/Special:FilePath/Tiwa%20Savage%27s%20studio%20portrait.jpg',
+  8: 'https://commons.wikimedia.org/wiki/Special:FilePath/BasketMouth%20at%20AMVCA%202020%2063%20%28cropped%29.jpg',
+  9: 'https://www.lindaikejisblog.com/photos/shares/6204ad08dd28c.jpg',
+ 10: 'https://upload.wikimedia.org/wikipedia/commons/5/54/Ebuka_Obi-Uchendu_%28cropped%29.jpg',
+  11: 'https://www.iamkaffy.com/images/kaffy_work.jpg',
+12: 'https://i.pinimg.com/736x/25/54/47/2554474baafd2c7980179cebe719956e--african-models-african-women.jpg',
+  13: 'https://upload.wikimedia.org/wikipedia/commons/0/0b/0K8A7975_%2853451429413%29_%28cropped%29.jpg',
+  14: 'https://commons.wikimedia.org/wiki/Special:FilePath/Asisat%20Oshoala%2020190421.jpg',
+  15: 'https://commons.wikimedia.org/wiki/Special:FilePath/Tobi%20Amusan%20%282024%29.jpg',
+  16: 'https://commons.wikimedia.org/wiki/Special:FilePath/Anthony.Joshua.JPG',
+};
+
 const celebrities = [
 
 {
@@ -2715,7 +2734,7 @@ achievements: [
 },
 ].map((celebrity) => ({
   ...celebrity,
-  image: celebrity.image ?? '',
+  image: celebrityImages[celebrity.id] || celebrity.image || '',
   biography: celebrity.biography ?? '',
   career: celebrity.career ?? [],
   achievements: celebrity.achievements ?? [],

@@ -535,9 +535,40 @@ button.result-card:focus-visible {
   }
 
   .profile-image {
-    width: 150px;
-    height: 150px;
-  }
+  width: 150px;
+  height: 150px;
+  overflow: hidden;
+}
+
+.profile-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+  display: block;
+}
+
+/* Individual celebrity portrait framing */
+
+/* Funke Akindele */
+.celebrity-photo-3 {
+  object-position: center top;
+}
+
+/* Ebuka Obi-Uchendu */
+.celebrity-photo-10 {
+  object-position: center top;
+}
+
+/* Oluchi Onweagba */
+.celebrity-photo-12 {
+  object-position: center top;
+}
+
+/* Victor Osimhen */
+.celebrity-photo-13 {
+  object-position: center top;
+}
 
   .profile-content {
     grid-template-columns: 1fr;
