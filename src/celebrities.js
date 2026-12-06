@@ -1,4 +1,5 @@
 const celebrities = [
+
 {
   id: 1,
   name: 'Genevieve Nnaji',
@@ -7,37 +8,98 @@ const celebrities = [
   sector: 'Film & Television',
   status: 'Living',
   image: '',
+
   biography:
     'Genevieve Nnaji is a Nigerian actress, film producer and director widely regarded as one of the influential figures in Nollywood. She began her acting career as a child in the television series Ripples and made her feature film debut in Most Wanted in 1998. Over the years, she became known for her performances in Nigerian and international productions. In 2018, she made her directorial debut with Lionheart, which became the first Netflix original film from Nigeria.',
+
   career: [
-    '1980s — Appeared as a child actor in the Nigerian television series Ripples',
-    '1998 — Made her feature film debut in Most Wanted',
-    '2005 — Won the Africa Movie Academy Award for Best Actress in a Leading Role',
-    '2010 — Starred in Ije: The Journey and Tango with Me',
-    '2013 — Appeared in Half of a Yellow Sun',
-    '2015 — Produced and starred in Road to Yesterday',
-    '2018 — Directed, produced and starred in Lionheart',
-    '2018 — Lionheart became the first Netflix original film from Nigeria',
-    '2023 — Served as executive producer of I Do Not Come to You by Chance',
-  ],
+  {
+    "id": "career-1980s-ripples",
+    "date": "1980s",
+    "description": "Appeared as a child actor in the Nigerian television series Ripples"
+  },
+  {
+    "id": "career-1998-most-wanted",
+    "date": "1998",
+    "description": "Made her feature film debut in Most Wanted"
+  },
+  {
+    "id": "career-2005-amaa",
+    "date": "2005",
+    "description": "Won the Africa Movie Academy Award for Best Actress in a Leading Role"
+  },
+  {
+    "id": "career-2010-ije-tango",
+    "date": "2010",
+    "description": "Starred in Ije: The Journey and Tango with Me"
+  },
+  {
+    "id": "career-2013-half-yellow-sun",
+    "date": "2013",
+    "description": "Appeared in Half of a Yellow Sun"
+  },
+  {
+    "id": "career-2015-road-to-yesterday",
+    "date": "2015",
+    "description": "Produced and starred in Road to Yesterday"
+  },
+  {
+    "id": "career-2018-lionheart",
+    "date": "2018",
+    "description": "Directed, produced and starred in Lionheart"
+  },
+  {
+    "id": "career-2018-netflix",
+    "date": "2018",
+    "description": "Lionheart became the first Netflix original film from Nigeria"
+  },
+  {
+    "id": "career-2023-idnotcometoyou",
+    "date": "2023",
+    "description": "Served as executive producer of I Do Not Come to You by Chance"
+  }
+],
+
   achievements: [
-    '2005 — Africa Movie Academy Award for Best Actress in a Leading Role',
-    '2011 — Honoured with the national award Member of the Order of the Federal Republic (MFR)',
-    '2018 — Lionheart became the first Netflix original film from Nigeria',
-    '2019 — Lionheart became Nigeria’s first submission for the Academy Award for Best International Feature Film',
-    '2026 — Honoured at the Red Sea Film Foundation’s Women in Cinema Gala during the Cannes Film Festival',
-  ],
+  {
+    "id": "achievement-2005-amaa",
+    "date": "2005",
+    "description": "Africa Movie Academy Award for Best Actress in a Leading Role"
+  },
+  {
+    "id": "achievement-2011-mfr",
+    "date": "2011",
+    "description": "Honoured with the national award Member of the Order of the Federal Republic (MFR)"
+  },
+  {
+    "id": "achievement-2018-lionheart",
+    "date": "2018",
+    "description": "Lionheart became the first Netflix original film from Nigeria"
+  },
+  {
+    "id": "achievement-2019-academy",
+    "date": "2019",
+    "description": "Lionheart became Nigeria’s first submission for the Academy Award for Best International Feature Film"
+  },
+  {
+    "id": "achievement-2026-cannes",
+    "date": "2026",
+    "description": "Honoured at the Red Sea Film Foundation’s Women in Cinema Gala during the Cannes Film Festival"
+  }
+],
+
   professionalDetails: {
     'Full Name': 'Genevieve Nnaji',
     Profession: 'Actress, Producer and Director',
     Nationality: 'Nigerian',
     'Date of Birth': '3 May 1979',
     'Place of Birth': 'Mbaise, Imo State, Nigeria',
-    'Education': 'University of Lagos',
+    Education: 'University of Lagos',
     'Known For': 'Nollywood and African Cinema',
     'Directorial Debut': 'Lionheart (2018)',
     'Active Since': '1980s',
   },
+
   updates: [
     {
       title: 'Honoured at the Women in Cinema Gala in Cannes',
@@ -46,33 +108,35 @@ const celebrities = [
         'Genevieve Nnaji was recognised by the Red Sea Film Foundation at its Women in Cinema Gala during the 79th Cannes Film Festival, celebrating her contributions to African cinema.',
     },
   ],
+
   sources: [
     {
       title: 'Red Sea Film Foundation — Women in Cinema 2026',
-      url: 'https://redseafilmfest.com/en/press/the-red-sea-film-foundation-hounours-women-in-cinema-at-the-79th-cannes-film-festival/'
+      url: 'https://redseafilmfest.com/en/press/the-red-sea-film-foundation-hounours-women-in-cinema-at-the-79th-cannes-film-festival/',
     },
     {
       title: 'Nollywood Archive — Genevieve Nnaji',
-      url: 'https://nollywoodarchive.com/legend/genevieve-nnaji'
+      url: 'https://nollywoodarchive.com/legend/genevieve-nnaji',
     },
     {
       title: 'Africa Movie Academy Awards — 2005 Winner Archive',
-      url: 'https://www.ama-awards.com/public_html/archive/2005/winner/genevieve-nnaji'
+      url: 'https://www.ama-awards.com/public_html/archive/2005/winner/genevieve-nnaji',
     },
     {
       title: 'The Nollywood Reporter — Genevieve Nnaji Honoured at Cannes 2026',
-      url: 'https://thenollywoodreporter.com/news/genevieve-nnaji-honoured-at-women-in-cinema-gala-at-cannes-2026-news/'
+      url: 'https://thenollywoodreporter.com/news/genevieve-nnaji-honoured-at-women-in-cinema-gala-at-cannes-2026-news/',
     },
     {
       title: 'RFLD — Genevieve Nnaji Profile',
-      url: 'https://rflgd.org/rfld-tracker-platform/icons/genevieve-nnaji/'
+      url: 'https://rflgd.org/rfld-tracker-platform/icons/genevieve-nnaji/',
     },
     {
       title: 'Netflix — Lionheart, Nigeria’s First Netflix Original Film',
-      url: 'https://about.netflix.com/en/news/netflix-acquires-worldwide-rights-to-lionheart'
+      url: 'https://about.netflix.com/en/news/netflix-acquires-worldwide-rights-to-lionheart',
     },
   ],
 },
+
 
 {
   id: 2,
@@ -85,23 +149,79 @@ const celebrities = [
   biography:
     'Ramsey Tokunbo Nouah Jr. is a Nigerian actor, producer and film director. Born on 19 December 1970, he began his acting career in the early 1990s through the Nigerian television soap opera Fortunes, where he played Jeff Akin-Thomas. He became widely recognised for his romantic roles and earned the nickname Lover Boy. Over the years, he established himself as one of Nollywood’s prominent actors before expanding into film production and directing. His directorial debut, Living in Bondage: Breaking Free, was released in 2019.',
   career: [
-    'Early 1990s — Began his acting career in the television series Fortunes',
-    '1996 — Starred in the film Silent Night',
-    '2004 — Appeared in Dangerous Twins, playing two different characters',
-    '2009 — Starred in The Figurine',
-    '2014 — Appeared in 30 Days in Atlanta',
-    '2016 — Starred in the historical drama film 76',
-    '2019 — Made his directorial debut with Living in Bondage: Breaking Free',
-    '2020 — Directed Rattlesnake: The Ahanna Story',
-    '2022 — Appeared in the Netflix series Blood Sisters',
-    '2024 — Directed Tòkunbọ̀',
-  ],
-  achievements: [
-    '2010 — Africa Movie Academy Award for Best Actor in a Leading Role for The Figurine',
-    '2020 — Africa Movie Academy Award for Best Actor in a Supporting Role for Living in Bondage: Breaking Free',
-    '2020 — Africa Magic Viewers’ Choice Award for Best Director for Living in Bondage: Breaking Free',
-    '2022 — Africa Magic Viewers’ Choice Award for Best Director for Rattlesnake: The Ahanna Story',
-  ],
+  {
+    "id": "career-early-1990s-fortunes",
+    "date": "Early 1990s",
+    "description": "Began his acting career in the television series Fortunes"
+  },
+  {
+    "id": "career-1996-silent-night",
+    "date": "1996",
+    "description": "Starred in the film Silent Night"
+  },
+  {
+    "id": "career-2004-dangerous-twins",
+    "date": "2004",
+    "description": "Appeared in Dangerous Twins, playing two different characters"
+  },
+  {
+    "id": "career-2009-the-figurine",
+    "date": "2009",
+    "description": "Starred in The Figurine"
+  },
+  {
+    "id": "career-2014-30-days-in-atlanta",
+    "date": "2014",
+    "description": "Appeared in 30 Days in Atlanta"
+  },
+  {
+    "id": "career-2016-76",
+    "date": "2016",
+    "description": "Starred in the historical drama film 76"
+  },
+  {
+    "id": "career-2019-living-in-bondage",
+    "date": "2019",
+    "description": "Made his directorial debut with Living in Bondage: Breaking Free"
+  },
+  {
+    "id": "career-2020-rattlesnake",
+    "date": "2020",
+    "description": "Directed Rattlesnake: The Ahanna Story"
+  },
+  {
+    "id": "career-2022-blood-sisters",
+    "date": "2022",
+    "description": "Appeared in the Netflix series Blood Sisters"
+  },
+  {
+    "id": "career-2024-tokunbo",
+    "date": "2024",
+    "description": "Directed Tòkunbọ̀"
+  }
+],
+achievements: [
+  {
+    "id": "achievement-2010-amaa",
+    "date": "2010",
+    "description": "Africa Movie Academy Award for Best Actor in a Leading Role for The Figurine"
+  },
+  {
+    "id": "achievement-2020-amaa",
+    "date": "2020",
+    "description": "Africa Movie Academy Award for Best Actor in a Supporting Role for Living in Bondage: Breaking Free"
+  },
+  {
+    "id": "achievement-2020-amvca",
+    "date": "2020",
+    "description": "Africa Magic Viewers’ Choice Award for Best Director for Living in Bondage: Breaking Free"
+  },
+  {
+    "id": "achievement-2022-amvca",
+    "date": "2022",
+    "description": "Africa Magic Viewers’ Choice Award for Best Director for Rattlesnake: The Ahanna Story"
+  }
+],
   professionalDetails: {
     'Full Name': 'Ramsey Tokunbo Nouah Jr.',
     Profession: 'Actor, Producer and Film Director',
@@ -145,28 +265,100 @@ const celebrities = [
   image: '',
   biography:
     'Olufunke Ayotunde Akindele, professionally known as Funke Akindele, is a Nigerian actress, filmmaker, producer and director. She gained early recognition through the United Nations Population Fund-sponsored television series I Need to Know, in which she played Bisi. Her breakthrough film role came with Jenifa in 2008, a performance that helped establish her as one of Nollywood’s most recognisable actresses. She later expanded into film production and directing, creating successful projects including Jenifa’s Diary, Omo Ghetto: The Saga, Battle on Buka Street, A Tribe Called Judah and Everybody Loves Jenifa. She is also recognised for her achievements in Nigerian cinema and her contribution to social advocacy.',
-  career: [
-    '1998–2002 — Appeared as Bisi in the television series I Need to Know',
-    '2008 — Starred in Jenifa, a film that became a major breakthrough in her career',
-    '2010 — Starred in Omo Ghetto',
-    '2015 — Launched the television comedy series Jenifa’s Diary',
-    '2019 — Made her cinematic directorial debut with Your Excellency',
-    '2020 — Directed and starred in Omo Ghetto: The Saga',
-    '2022 — Directed and starred in Battle on Buka Street',
-    '2023 — Produced, directed and starred in A Tribe Called Judah',
-    '2024 — Released Everybody Loves Jenifa',
-    '2025 — Released Behind the Scenes and Finding Me',
-  ],
+ career: [
+  {
+    "id": "career-1998-2002-need-to-know",
+    "date": "1998–2002",
+    "description": "Appeared as Bisi in the television series I Need to Know"
+  },
+  {
+    "id": "career-2008-jenifa",
+    "date": "2008",
+    "description": "Starred in Jenifa, a film that became a major breakthrough in her career"
+  },
+  {
+    "id": "career-2010-omo-ghetto",
+    "date": "2010",
+    "description": "Starred in Omo Ghetto"
+  },
+  {
+    "id": "career-2015-jenifas-diary",
+    "date": "2015",
+    "description": "Launched the television comedy series Jenifa’s Diary"
+  },
+  {
+    "id": "career-2019-your-excellency",
+    "date": "2019",
+    "description": "Made her cinematic directorial debut with Your Excellency"
+  },
+  {
+    "id": "career-2020-omo-ghetto-saga",
+    "date": "2020",
+    "description": "Directed and starred in Omo Ghetto: The Saga"
+  },
+  {
+    "id": "career-2022-battle-on-buka-street",
+    "date": "2022",
+    "description": "Directed and starred in Battle on Buka Street"
+  },
+  {
+    "id": "career-2023-tribe-called-judah",
+    "date": "2023",
+    "description": "Produced, directed and starred in A Tribe Called Judah"
+  },
+  {
+    "id": "career-2024-everybody-loves-jenifa",
+    "date": "2024",
+    "description": "Released Everybody Loves Jenifa"
+  },
+  {
+    "id": "career-2025-films",
+    "date": "2025",
+    "description": "Released Behind the Scenes and Finding Me"
+  }
+],
   achievements: [
-    '2009 — Africa Movie Academy Award for Best Actress in a Leading Role for Jenifa',
-    '2014 — Africa Magic Viewers’ Choice Award for Best Actress in a Comedy',
-    '2016 — Africa Magic Viewers’ Choice Award for Best Actress in a Comedy',
-    '2017 — Africa Magic Viewers’ Choice Award for Best Actress in a Comedy',
-    '2020 — Africa Magic Viewers’ Choice Award for Best Actress in a Comedy',
-    '2022 — Africa Magic Viewers’ Choice Award for Best Actress in a Comedy',
-    '2024 — Appointed UNAIDS National Goodwill Ambassador for Nigeria',
-    '2026 — Received four National Film and Video Censors Board awards recognising her box-office achievements',
-  ],
+  {
+    "id": "achievement-2009-amaa",
+    "date": "2009",
+    "description": "Africa Movie Academy Award for Best Actress in a Leading Role for Jenifa"
+  },
+  {
+    "id": "achievement-2014-amvca",
+    "date": "2014",
+    "description": "Africa Magic Viewers’ Choice Award for Best Actress in a Comedy"
+  },
+  {
+    "id": "achievement-2016-amvca",
+    "date": "2016",
+    "description": "Africa Magic Viewers’ Choice Award for Best Actress in a Comedy"
+  },
+  {
+    "id": "achievement-2017-amvca",
+    "date": "2017",
+    "description": "Africa Magic Viewers’ Choice Award for Best Actress in a Comedy"
+  },
+  {
+    "id": "achievement-3-2020-amvca",
+    "date": "2020",
+    "description": "Africa Magic Viewers’ Choice Award for Best Actress in a Comedy"
+  },
+  {
+    "id": "achievement-3-2022-amvca",
+    "date": "2022",
+    "description": "Africa Magic Viewers’ Choice Award for Best Actress in a Comedy"
+  },
+  {
+    "id": "achievement-2024-unaids",
+    "date": "2024",
+    "description": "Appointed UNAIDS National Goodwill Ambassador for Nigeria"
+  },
+  {
+    "id": "achievement-2026-nfvcb",
+    "date": "2026",
+    "description": "Received four National Film and Video Censors Board awards recognising her box-office achievements"
+  }
+],
   professionalDetails: {
     'Full Name': 'Olufunke Ayotunde Akindele',
     Profession: 'Actress, Producer, Director and Filmmaker',
@@ -219,22 +411,74 @@ const celebrities = [
   biography:
     'Chief Peter Uwadiegwu Ogugua Edochie, popularly known as Pete Edochie, was a Nigerian actor and broadcaster celebrated for his contribution to African cinema and cultural storytelling. Born on 7 March 1947 in Zaria, Kaduna State, he began his broadcasting career in 1967 with the Eastern Nigerian Broadcasting Corporation. He rose through the broadcasting profession to become Director of Programmes and Deputy Managing Director at the Anambra Broadcasting Service. He gained national recognition in the 1980s for his portrayal of Okonkwo in the Nigerian Television Authority adaptation of Chinua Achebe’s Things Fall Apart. He later became one of Nollywood’s most respected actors, appearing in productions such as Igodo, Rituals and Lionheart. His distinctive voice, commanding performances and memorable use of traditional proverbs became defining features of his screen presence. He died on 25 November 2026 at the age of 79.',
   career: [
-    '1967 — Began his broadcasting career with the Eastern Nigerian Broadcasting Corporation',
-    '1980 — Received professional broadcasting training at the BBC',
-    '1980s — Rose to national prominence portraying Okonkwo in the television adaptation of Things Fall Apart',
-    '1987 — Became the pioneer director of ABS 3 FM Stereo in Enugu',
-    '1999 — Featured in the epic film Igodo',
-    '2000s — Appeared in several Nollywood productions, including Rituals and Billionaire’s Club',
-    '2018 — Played Chief Ernest Obiagu in Genevieve Nnaji’s Lionheart',
-    '2026 — Passed away at the age of 79, leaving behind a lasting contribution to Nigerian broadcasting and cinema',
-  ],
+  {
+    "id": "career-4-01",
+    "date": "1967",
+    "description": "Began his broadcasting career with the Eastern Nigerian Broadcasting Corporation"
+  },
+  {
+    "id": "career-4-02",
+    "date": "1980",
+    "description": "Received professional broadcasting training at the BBC"
+  },
+  {
+    "id": "career-4-03",
+    "date": "1980s",
+    "description": "Rose to national prominence portraying Okonkwo in the television adaptation of Things Fall Apart"
+  },
+  {
+    "id": "career-4-04",
+    "date": "1987",
+    "description": "Became the pioneer director of ABS 3 FM Stereo in Enugu"
+  },
+  {
+    "id": "career-4-05",
+    "date": "1999",
+    "description": "Featured in the epic film Igodo"
+  },
+  {
+    "id": "career-4-06",
+    "date": "2000s",
+    "description": "Appeared in several Nollywood productions, including Rituals and Billionaire’s Club"
+  },
+  {
+    "id": "career-4-07",
+    "date": "2018",
+    "description": "Played Chief Ernest Obiagu in Genevieve Nnaji’s Lionheart"
+  },
+  {
+    "id": "career-4-08",
+    "date": "2026",
+    "description": "Passed away at the age of 79, leaving behind a lasting contribution to Nigerian broadcasting and cinema"
+  }
+],
   achievements: [
-    '2003 — Received the national honour of Member of the Order of the Niger (MON)',
-    '2014 — Received the Africa Magic Viewers’ Choice Awards Industry Merit Award',
-    'Received a Lifetime Achievement Award from the Africa Film Academy',
-    'Recognised for his iconic portrayal of Okonkwo in Things Fall Apart',
-    'Remembered as one of the influential veteran figures in Nigerian cinema and broadcasting',
-  ],
+  {
+    "id": "achievement-4-01",
+    "date": "2003",
+    "description": "Received the national honour of Member of the Order of the Niger (MON)"
+  },
+  {
+    "id": "achievement-4-02",
+    "date": "2014",
+    "description": "Received the Africa Magic Viewers’ Choice Awards Industry Merit Award"
+  },
+  {
+    "id": "achievement-4-03",
+    "date": null,
+    "description": "Received a Lifetime Achievement Award from the Africa Film Academy"
+  },
+  {
+    "id": "achievement-4-04",
+    "date": null,
+    "description": "Recognised for his iconic portrayal of Okonkwo in Things Fall Apart"
+  },
+  {
+    "id": "achievement-4-05",
+    "date": null,
+    "description": "Remembered as one of the influential veteran figures in Nigerian cinema and broadcasting"
+  }
+],
   professionalDetails: {
     'Full Name': 'Peter Uwadiegwu Ogugua Edochie',
     Profession: 'Actor and Veteran Broadcaster',
@@ -293,21 +537,69 @@ const celebrities = [
   biography:
     'David Adedeji Adeleke, professionally known as Davido, is a Nigerian-American singer, songwriter and record producer. Born in Atlanta, Georgia, and raised in Lagos, Nigeria, he emerged as a major figure in contemporary Afrobeats. His career gained significant momentum with songs such as Back When and Dami Duro, followed by successful albums and international collaborations.',
   career: [
-    '2011 — Released Back When featuring Naeto C',
-    '2012 — Released debut studio album Omo Baba Olowo',
-    '2016 — Signed a recording deal with Sony Music',
-    '2019 — Released A Good Time',
-    '2020 — Released A Better Time',
-    '2023 — Released Timeless',
-    '2025 — Released 5ive',
-    '31 July 2026 — Released Oriadé, his sixth studio album, a 13-track project',
-  ],
+  {
+    "id": "career-5-01",
+    "date": "2011",
+    "description": "Released Back When featuring Naeto C"
+  },
+  {
+    "id": "career-5-02",
+    "date": "2012",
+    "description": "Released debut studio album Omo Baba Olowo"
+  },
+  {
+    "id": "career-5-03",
+    "date": "2016",
+    "description": "Signed a recording deal with Sony Music"
+  },
+  {
+    "id": "career-5-04",
+    "date": "2019",
+    "description": "Released A Good Time"
+  },
+  {
+    "id": "career-5-05",
+    "date": "2020",
+    "description": "Released A Better Time"
+  },
+  {
+    "id": "career-5-06",
+    "date": "2023",
+    "description": "Released Timeless"
+  },
+  {
+    "id": "career-5-07",
+    "date": "2025",
+    "description": "Released 5ive"
+  },
+  {
+    "id": "career-5-08",
+    "date": "31 July 2026",
+    "description": "Released Oriadé, his sixth studio album, a 13-track project"
+  }
+],
   achievements: [
-    '2012 — Next Rated winner at The Headies',
-    '2018 — BET Award for Best International Act',
-    '2024 — Received three Grammy nominations for Timeless, FEEL and UNAVAILABLE',
-    '2026 — Released Oriadé, his sixth studio album, through Sony Music Entertainment UK',
-  ],
+  {
+    "id": "achievement-5-01",
+    "date": "2012",
+    "description": "Next Rated winner at The Headies"
+  },
+  {
+    "id": "achievement-5-02",
+    "date": "2018",
+    "description": "BET Award for Best International Act"
+  },
+  {
+    "id": "achievement-5-03",
+    "date": "2024",
+    "description": "Received three Grammy nominations for Timeless, FEEL and UNAVAILABLE"
+  },
+  {
+    "id": "achievement-5-04",
+    "date": "2026",
+    "description": "Released Oriadé, his sixth studio album, through Sony Music Entertainment UK"
+  }
+],
   professionalDetails: {
     'Musical Role': 'Singer, Songwriter and Record Producer',
     Genre: 'Afrobeats, Afropop and Pop',
@@ -364,29 +656,109 @@ const celebrities = [
   biography:
     'Damini Ebunoluwa Ogulu, professionally known as Burna Boy, is a Nigerian singer, songwriter and record producer. Born on 2 July 1991 in Port Harcourt, Rivers State, he is recognised internationally for his Afro-fusion sound, which blends Afrobeats, reggae, dancehall, hip-hop and other musical influences. He gained mainstream recognition in 2012 with his breakthrough single Like to Party and released his debut studio album L.I.F.E in 2013. His international career expanded through albums including African Giant, Twice as Tall, Love, Damini, I Told Them... and No Sign of Weakness. In 2021, he won the Grammy Award for Best Global Music Album for Twice as Tall. He continues to release music and perform internationally.',
   career: [
-    '2012 — Gained mainstream recognition with the breakthrough single Like to Party',
-    '2013 — Released his debut studio album L.I.F.E',
-    '2015 — Released his second studio album On a Spaceship',
-    '2018 — Released Outside, featuring the hit single Ye',
-    '2019 — Released African Giant, strengthening his international recognition',
-    '2020 — Released Twice as Tall, executive-produced by Diddy',
-    '2021 — Won the Grammy Award for Best Global Music Album for Twice as Tall',
-    '2022 — Released Love, Damini, featuring the hit single Last Last',
-    '2023 — Released I Told Them..., which reached No. 1 on the UK Official Albums Chart',
-    '2025 — Released his seventh studio album No Sign of Weakness',
-    '2026 — Released “Dai Dai” with Shakira, the official FIFA World Cup 2026 song; “Bigger” appeared on GTA VI: The Album',
-  ],
+  {
+    "id": "career-6-01",
+    "date": "2012",
+    "description": "Gained mainstream recognition with the breakthrough single Like to Party"
+  },
+  {
+    "id": "career-6-02",
+    "date": "2013",
+    "description": "Released his debut studio album L.I.F.E"
+  },
+  {
+    "id": "career-6-03",
+    "date": "2015",
+    "description": "Released his second studio album On a Spaceship"
+  },
+  {
+    "id": "career-6-04",
+    "date": "2018",
+    "description": "Released Outside, featuring the hit single Ye"
+  },
+  {
+    "id": "career-6-05",
+    "date": "2019",
+    "description": "Released African Giant, strengthening his international recognition"
+  },
+  {
+    "id": "career-6-06",
+    "date": "2020",
+    "description": "Released Twice as Tall, executive-produced by Diddy"
+  },
+  {
+    "id": "career-6-07",
+    "date": "2021",
+    "description": "Won the Grammy Award for Best Global Music Album for Twice as Tall"
+  },
+  {
+    "id": "career-6-08",
+    "date": "2022",
+    "description": "Released Love, Damini, featuring the hit single Last Last"
+  },
+  {
+    "id": "career-6-09",
+    "date": "2023",
+    "description": "Released I Told Them..., which reached No. 1 on the UK Official Albums Chart"
+  },
+  {
+    "id": "career-6-10",
+    "date": "2025",
+    "description": "Released his seventh studio album No Sign of Weakness"
+  },
+  {
+    "id": "career-6-11",
+    "date": "2026",
+    "description": "Released “Dai Dai” with Shakira, the official FIFA World Cup 2026 song; “Bigger” appeared on GTA VI: The Album"
+  }
+],
   achievements: [
-    '2019 — BET Award for Best International Act',
-    '2019 — African Artist of the Year at the All Africa Music Awards',
-    '2020 — BET Award for Best International Act',
-    '2021 — Grammy Award for Best Global Music Album for Twice as Tall',
-    '2021 — BET Award for Best International Act',
-    '2023 — BET Award for Best International Act',
-    '2026 — Received 68th Grammy Awards nominations for Best Global Music Album (No Sign of Weakness) and Best African Music Performance (Love)',
-    '2027 — Received a 69th Grammy Awards nomination for Best Global Music Performance for Dai Dai, featuring Shakira',
-    'As of December 2026 — One Grammy win from 14 career nominations, including the 2027 nomination for “Dai Dai”',
-  ],
+  {
+    "id": "achievement-6-01",
+    "date": "2019",
+    "description": "BET Award for Best International Act"
+  },
+  {
+    "id": "achievement-6-02",
+    "date": "2019",
+    "description": "African Artist of the Year at the All Africa Music Awards"
+  },
+  {
+    "id": "achievement-6-03",
+    "date": "2020",
+    "description": "BET Award for Best International Act"
+  },
+  {
+    "id": "achievement-6-04",
+    "date": "2021",
+    "description": "Grammy Award for Best Global Music Album for Twice as Tall"
+  },
+  {
+    "id": "achievement-6-05",
+    "date": "2021",
+    "description": "BET Award for Best International Act"
+  },
+  {
+    "id": "achievement-6-06",
+    "date": "2023",
+    "description": "BET Award for Best International Act"
+  },
+  {
+    "id": "achievement-6-07",
+    "date": "2026",
+    "description": "Received 68th Grammy Awards nominations for Best Global Music Album (No Sign of Weakness) and Best African Music Performance (Love)"
+  },
+  {
+    "id": "achievement-6-08",
+    "date": "2027",
+    "description": "Received a 69th Grammy Awards nomination for Best Global Music Performance for Dai Dai, featuring Shakira"
+  },
+  {
+    "id": "achievement-6-09",
+    "date": "As of December 2026",
+    "description": "One Grammy win from 14 career nominations, including the 2027 nomination for “Dai Dai”"
+  }
+],
   professionalDetails: {
     'Full Name': 'Damini Ebunoluwa Ogulu',
     Profession: 'Singer, Songwriter and Record Producer',
@@ -474,32 +846,124 @@ const celebrities = [
   biography:
     'Tiwatope Omolara Savage, professionally known as Tiwa Savage, is a Nigerian singer, songwriter and actress. Born on 5 February 1980 in Lagos, Nigeria, she moved to the United Kingdom with her family at the age of 11. She developed her musical career through backing vocals and songwriting, working with international performers before studying professional music at Berklee College of Music. After returning to Nigeria, she became one of the leading female figures in contemporary Afrobeats. Her music blends Afrobeats, Afropop, R&B, soul and pop, with performances in English and Yoruba. She is known for albums including Once Upon a Time, R.E.D., Celia and This One Is Personal, as well as her role in the film Water and Garri.',
   career: [
-    '1996 — Began performing as a backing vocalist while developing her music career',
-    '2006 — Competed in the third series of The X Factor UK, reaching the final 24',
-    '2007–2009 — Studied Professional Music at Berklee College of Music and developed her songwriting career',
-    '2009 — Signed a songwriting and publishing deal with Sony/ATV Music Publishing',
-    '2010 — Released her debut solo single Kele Kele Love',
-    '2012 — Joined Mavin Records and appeared on the Solar Plexus compilation album',
-    '2013 — Released her debut studio album Once Upon a Time',
-    '2015 — Released her second studio album R.E.D.',
-    '2017 — Released the Sugarcane EP',
-    '2018 — Won Best African Act at the MTV Europe Music Awards',
-    '2019 — Signed an international recording deal with Universal Music Group and Motown Records',
-    '2019 — Featured on Beyoncé’s The Lion King: The Gift soundtrack with Keys to the Kingdom',
-    '2020 — Released her third studio album Celia',
-    '2021 — Released the Water & Garri EP, featuring Somebody’s Son with Brandy',
-    '2023 — Performed at the Coronation Concert for King Charles III at Windsor Castle',
-    '2024 — Made her leading feature-film debut in Water and Garri and released its original soundtrack',
-    '2025 — Released her fourth studio album This One Is Personal',
-    '2026 — Appeared on the single TENSION, released on 27 November',
-  ],
+  {
+    "id": "career-7-01",
+    "date": "1996",
+    "description": "Began performing as a backing vocalist while developing her music career"
+  },
+  {
+    "id": "career-7-02",
+    "date": "2006",
+    "description": "Competed in the third series of The X Factor UK, reaching the final 24"
+  },
+  {
+    "id": "career-7-03",
+    "date": "2007–2009",
+    "description": "Studied Professional Music at Berklee College of Music and developed her songwriting career"
+  },
+  {
+    "id": "career-7-04",
+    "date": "2009",
+    "description": "Signed a songwriting and publishing deal with Sony/ATV Music Publishing"
+  },
+  {
+    "id": "career-7-05",
+    "date": "2010",
+    "description": "Released her debut solo single Kele Kele Love"
+  },
+  {
+    "id": "career-7-06",
+    "date": "2012",
+    "description": "Joined Mavin Records and appeared on the Solar Plexus compilation album"
+  },
+  {
+    "id": "career-7-07",
+    "date": "2013",
+    "description": "Released her debut studio album Once Upon a Time"
+  },
+  {
+    "id": "career-7-08",
+    "date": "2015",
+    "description": "Released her second studio album R.E.D."
+  },
+  {
+    "id": "career-7-09",
+    "date": "2017",
+    "description": "Released the Sugarcane EP"
+  },
+  {
+    "id": "career-7-10",
+    "date": "2018",
+    "description": "Won Best African Act at the MTV Europe Music Awards"
+  },
+  {
+    "id": "career-7-11",
+    "date": "2019",
+    "description": "Signed an international recording deal with Universal Music Group and Motown Records"
+  },
+  {
+    "id": "career-7-12",
+    "date": "2019",
+    "description": "Featured on Beyoncé’s The Lion King: The Gift soundtrack with Keys to the Kingdom"
+  },
+  {
+    "id": "career-7-13",
+    "date": "2020",
+    "description": "Released her third studio album Celia"
+  },
+  {
+    "id": "career-7-14",
+    "date": "2021",
+    "description": "Released the Water & Garri EP, featuring Somebody’s Son with Brandy"
+  },
+  {
+    "id": "career-7-15",
+    "date": "2023",
+    "description": "Performed at the Coronation Concert for King Charles III at Windsor Castle"
+  },
+  {
+    "id": "career-7-16",
+    "date": "2024",
+    "description": "Made her leading feature-film debut in Water and Garri and released its original soundtrack"
+  },
+  {
+    "id": "career-7-17",
+    "date": "2025",
+    "description": "Released her fourth studio album This One Is Personal"
+  },
+  {
+    "id": "career-7-18",
+    "date": "2026",
+    "description": "Appeared on the single TENSION, released on 27 November"
+  }
+],
   achievements: [
-    '2018 — Best African Act at the MTV Europe Music Awards, becoming the first woman to win the category',
-    '2018 — Became the first African female artist to sell out London’s Indigo at The O2',
-    '2019 — Featured on Beyoncé’s The Lion King: The Gift soundtrack',
-    '2017 — Included in BBC 100 Women, recognising influential and inspiring women',
-    '2022 — Received an honorary degree from the University of Kent',
-  ],
+  {
+    "id": "achievement-7-01",
+    "date": "2018",
+    "description": "Best African Act at the MTV Europe Music Awards, becoming the first woman to win the category"
+  },
+  {
+    "id": "achievement-7-02",
+    "date": "2018",
+    "description": "Became the first African female artist to sell out London’s Indigo at The O2"
+  },
+  {
+    "id": "achievement-7-03",
+    "date": "2019",
+    "description": "Featured on Beyoncé’s The Lion King: The Gift soundtrack"
+  },
+  {
+    "id": "achievement-7-04",
+    "date": "2017",
+    "description": "Included in BBC 100 Women, recognising influential and inspiring women"
+  },
+  {
+    "id": "achievement-7-05",
+    "date": "2022",
+    "description": "Received an honorary degree from the University of Kent"
+  }
+],
   professionalDetails: {
     'Full Name': 'Tiwatope Omolara Savage',
     Profession: 'Singer, Songwriter and Actress',
@@ -558,32 +1022,124 @@ const celebrities = [
   biography:
     'Bright Okpocha, professionally known as Basketmouth, is a Nigerian stand-up comedian, actor, producer and entertainer. Born on 14 September 1978 in Lagos, Nigeria, he developed an interest in music and comedy from an early age. He began exploring stand-up comedy in the late 1990s and gained wider recognition after performing at Nite of a Thousand Laughs in 2000. He became known for his observational humour, storytelling and energetic stage performances. Beyond stand-up, Basketmouth has expanded into television, film production and music curation through projects such as My Flatmates, Papa Benji, LOL: Last One Laughing Naija, Yabasi and A Ghetto Love Story.',
   career: [
-    '1995 — Began exploring music and performing comedy',
-    '1998 — Started pursuing stand-up comedy more seriously',
-    '2000 — Gained wider recognition after performing at Nite of a Thousand Laughs',
-    '2001 — Began hosting his own stand-up comedy shows in Lagos',
-    '2008 — Took his Basketmouth Uncensored comedy show to the United Kingdom, including a sold-out performance at Indigo2',
-    '2010 — Established the Lord of the Ribs comedy show',
-    '2011 — Hosted The Big Friday Show on MTV Base',
-    '2013 — Performed internationally with Basketmouth Uncensored',
-    '2016 — Co-hosted Ridiculousness Africa on MTV',
-    '2017 — Became a lead actor and executive producer of the television sitcom My Flatmates',
-    '2020 — Created and produced the comedy series Papa Benji',
-    '2020 — Released Yabasi, the official soundtrack album for Papa Benji',
-    '2022 — Released the music project Horoscopes',
-    '2023 — Hosted the Nigerian edition of LOL: Last One Laughing on Prime Video',
-    '2024 — Produced and co-wrote the story for A Ghetto Love Story',
-    '2026 — Presented the stand-up project Yes, I Said It!',
-    '2026 — Released Yabasi Volume 2, featuring a range of Nigerian musical collaborators',
-  ],
+  {
+    "id": "career-8-01",
+    "date": "1995",
+    "description": "Began exploring music and performing comedy"
+  },
+  {
+    "id": "career-8-02",
+    "date": "1998",
+    "description": "Started pursuing stand-up comedy more seriously"
+  },
+  {
+    "id": "career-8-03",
+    "date": "2000",
+    "description": "Gained wider recognition after performing at Nite of a Thousand Laughs"
+  },
+  {
+    "id": "career-8-04",
+    "date": "2001",
+    "description": "Began hosting his own stand-up comedy shows in Lagos"
+  },
+  {
+    "id": "career-8-05",
+    "date": "2008",
+    "description": "Took his Basketmouth Uncensored comedy show to the United Kingdom, including a sold-out performance at Indigo2"
+  },
+  {
+    "id": "career-8-06",
+    "date": "2010",
+    "description": "Established the Lord of the Ribs comedy show"
+  },
+  {
+    "id": "career-8-07",
+    "date": "2011",
+    "description": "Hosted The Big Friday Show on MTV Base"
+  },
+  {
+    "id": "career-8-08",
+    "date": "2013",
+    "description": "Performed internationally with Basketmouth Uncensored"
+  },
+  {
+    "id": "career-8-09",
+    "date": "2016",
+    "description": "Co-hosted Ridiculousness Africa on MTV"
+  },
+  {
+    "id": "career-8-10",
+    "date": "2017",
+    "description": "Became a lead actor and executive producer of the television sitcom My Flatmates"
+  },
+  {
+    "id": "career-8-11",
+    "date": "2020",
+    "description": "Created and produced the comedy series Papa Benji"
+  },
+  {
+    "id": "career-8-12",
+    "date": "2020",
+    "description": "Released Yabasi, the official soundtrack album for Papa Benji"
+  },
+  {
+    "id": "career-8-13",
+    "date": "2022",
+    "description": "Released the music project Horoscopes"
+  },
+  {
+    "id": "career-8-14",
+    "date": "2023",
+    "description": "Hosted the Nigerian edition of LOL: Last One Laughing on Prime Video"
+  },
+  {
+    "id": "career-8-15",
+    "date": "2024",
+    "description": "Produced and co-wrote the story for A Ghetto Love Story"
+  },
+  {
+    "id": "career-8-16",
+    "date": "2026",
+    "description": "Presented the stand-up project Yes, I Said It!"
+  },
+  {
+    "id": "career-8-17",
+    "date": "2026",
+    "description": "Released Yabasi Volume 2, featuring a range of Nigerian musical collaborators"
+  }
+],
   achievements: [
-    '2017 — Won Pan-African Comic of the Year at the Savanna Comics’ Choice Awards',
-    '2018 — Won Pan-African Comic of the Year for the second consecutive year',
-    '2008 — Achieved a major international comedy milestone with a sold-out Indigo2 performance in London',
-    'Performed at major international comedy festivals, including Just for Laughs and the Montreux Comedy Festival',
-    'Established Lord of the Ribs as one of his recognised comedy show brands',
-    'Built a successful career across stand-up comedy, television, film production and music curation',
-  ],
+  {
+    "id": "achievement-8-01",
+    "date": "2017",
+    "description": "Won Pan-African Comic of the Year at the Savanna Comics’ Choice Awards"
+  },
+  {
+    "id": "achievement-8-02",
+    "date": "2018",
+    "description": "Won Pan-African Comic of the Year for the second consecutive year"
+  },
+  {
+    "id": "achievement-8-03",
+    "date": "2008",
+    "description": "Achieved a major international comedy milestone with a sold-out Indigo2 performance in London"
+  },
+  {
+    "id": "achievement-8-04",
+    "date": null,
+    "description": "Performed at major international comedy festivals, including Just for Laughs and the Montreux Comedy Festival"
+  },
+  {
+    "id": "achievement-8-05",
+    "date": null,
+    "description": "Established Lord of the Ribs as one of his recognised comedy show brands"
+  },
+  {
+    "id": "achievement-8-06",
+    "date": null,
+    "description": "Built a successful career across stand-up comedy, television, film production and music curation"
+  }
+],
   professionalDetails: {
     'Full Name': 'Bright Okpocha',
     Profession: 'Comedian, Actor, Producer and Music Curator',
@@ -651,29 +1207,109 @@ const celebrities = [
   biography:
     'Bovi Ugboma, professionally known as Bovi, is a Nigerian stand-up comedian, actor, writer and producer. Born in Benin City, Edo State, he began his entertainment career in 2007 through the television sitcom Extended Family, which he wrote and produced. He gained wider recognition through his stand-up performances and comedy productions, particularly the Man on Fire series and Naughty by Nature. His work extends beyond live comedy into television, film acting, screenwriting and production. He has appeared in productions including It’s Her Day, My Village People and Visa on Arrival, establishing himself as a versatile figure in Nigerian entertainment.',
   career: [
-    '2007 — Began his professional entertainment career with the sitcom Extended Family, which he wrote and produced',
-    '2008–2011 — Built his reputation through comedy shows and performances across Nigeria',
-    '2013 — Presented his one-man stand-up comedy show Man on Fire',
-    '2014 — Continued the Man on Fire comedy series with another Lagos edition',
-    '2016 — Appeared in the film It’s Her Day',
-    '2018 — Developed the Back to School comedy series',
-    '2019 — Returned with another edition of Man on Fire in Lagos',
-    '2021 — Appeared in the film My Village People',
-    '2021 — Continued his television and comedy work through Visa on Arrival',
-    '2022 — Presented the Naughty by Nature comedy show',
-    '2023 — Presented the Identity Crisis comedy special',
-    '2024 — Continued his work across stand-up, film and television',
-    '2026 — Took Guilty as Charged on an international comedy tour across the United Kingdom, Canada and Nigeria',
-    '2026 — Concluded the Guilty as Charged world tour with a Lagos performance on 11 October',
-  ],
+  {
+    "id": "career-9-01",
+    "date": "2007",
+    "description": "Began his professional entertainment career with the sitcom Extended Family, which he wrote and produced"
+  },
+  {
+    "id": "career-9-02",
+    "date": "2008–2011",
+    "description": "Built his reputation through comedy shows and performances across Nigeria"
+  },
+  {
+    "id": "career-9-03",
+    "date": "2013",
+    "description": "Presented his one-man stand-up comedy show Man on Fire"
+  },
+  {
+    "id": "career-9-04",
+    "date": "2014",
+    "description": "Continued the Man on Fire comedy series with another Lagos edition"
+  },
+  {
+    "id": "career-9-05",
+    "date": "2016",
+    "description": "Appeared in the film It’s Her Day"
+  },
+  {
+    "id": "career-9-06",
+    "date": "2018",
+    "description": "Developed the Back to School comedy series"
+  },
+  {
+    "id": "career-9-07",
+    "date": "2019",
+    "description": "Returned with another edition of Man on Fire in Lagos"
+  },
+  {
+    "id": "career-9-08",
+    "date": "2021",
+    "description": "Appeared in the film My Village People"
+  },
+  {
+    "id": "career-9-09",
+    "date": "2021",
+    "description": "Continued his television and comedy work through Visa on Arrival"
+  },
+  {
+    "id": "career-9-10",
+    "date": "2022",
+    "description": "Presented the Naughty by Nature comedy show"
+  },
+  {
+    "id": "career-9-11",
+    "date": "2023",
+    "description": "Presented the Identity Crisis comedy special"
+  },
+  {
+    "id": "career-9-12",
+    "date": "2024",
+    "description": "Continued his work across stand-up, film and television"
+  },
+  {
+    "id": "career-9-13",
+    "date": "2026",
+    "description": "Took Guilty as Charged on an international comedy tour across the United Kingdom, Canada and Nigeria"
+  },
+  {
+    "id": "career-9-14",
+    "date": "2026",
+    "description": "Concluded the Guilty as Charged world tour with a Lagos performance on 11 October"
+  }
+],
   achievements: [
-    '2021 — Won Most Popular Comedian at the Net Honours Awards',
-    '2021 — Received a nomination for Best Actor in a Comedy at the Africa Magic Viewers’ Choice Awards',
-    'Established Man on Fire as a recognised Nigerian stand-up comedy production',
-    'Built an international audience through performances in the United Kingdom, Canada, Australia and other countries',
-    'Recognised for creating, writing and producing the sitcom Extended Family',
-    'Developed a career spanning stand-up comedy, acting, television writing and film production',
-  ],
+  {
+    "id": "achievement-9-01",
+    "date": "2021",
+    "description": "Won Most Popular Comedian at the Net Honours Awards"
+  },
+  {
+    "id": "achievement-9-02",
+    "date": "2021",
+    "description": "Received a nomination for Best Actor in a Comedy at the Africa Magic Viewers’ Choice Awards"
+  },
+  {
+    "id": "achievement-9-03",
+    "date": null,
+    "description": "Established Man on Fire as a recognised Nigerian stand-up comedy production"
+  },
+  {
+    "id": "achievement-9-04",
+    "date": null,
+    "description": "Built an international audience through performances in the United Kingdom, Canada, Australia and other countries"
+  },
+  {
+    "id": "achievement-9-05",
+    "date": null,
+    "description": "Recognised for creating, writing and producing the sitcom Extended Family"
+  },
+  {
+    "id": "achievement-9-06",
+    "date": null,
+    "description": "Developed a career spanning stand-up comedy, acting, television writing and film production"
+  }
+],
   professionalDetails: {
     'Full Name': 'Bovi Ugboma',
     Profession: 'Comedian, Actor, Writer and Producer',
@@ -730,26 +1366,94 @@ const celebrities = [
   biography:
     'Chukwuebuka Obi-Uchendu, professionally known as Ebuka, is a Nigerian television presenter, lawyer, writer and media personality. Born on 14 July 1982 in Benin City, Edo State, he first gained national recognition as a housemate on the inaugural season of Big Brother Nigeria in 2006, finishing eighth in the competition. He later transitioned into broadcasting, hosting programmes including Friend or Foe, The GLO Show, The Spot and Rubbin’ Minds on Channels Television. In 2017, he returned to the Big Brother franchise as the host of Big Brother Naija, becoming one of the most recognisable television presenters in Nigeria. He is also known for his interviewing skills, distinctive fashion choices and contributions to Nigerian media.',
   career: [
-    '2006 — Competed in the first season of Big Brother Nigeria and finished eighth',
-    '2007 — Began developing his television presenting career after his reality television appearance',
-    '2007–2010 — Hosted television programmes including Friend or Foe, The GLO Show and Guinness Greatness TV',
-    '2007 onwards — Wrote a weekly newspaper column titled Contrast for ThisDay and contributed to other publications',
-    '2011 — Hosted a youth-focused presidential debate broadcast nationally ahead of Nigeria’s general elections',
-    '2013 — Became host of Rubbin’ Minds on Channels Television',
-    '2013 — Co-hosted The Spot on EbonyLife TV',
-    '2016 — Became host of Men’s Corner on EbonyLife TV',
-    '2017 — Announced as host of the revived Big Brother Naija',
-    '2017 onwards — Continued hosting Big Brother Naija across subsequent seasons',
-    '2025 — Returned as host for Big Brother Naija Season 10',
-  ],
+  {
+    "id": "career-10-01",
+    "date": "2006",
+    "description": "Competed in the first season of Big Brother Nigeria and finished eighth"
+  },
+  {
+    "id": "career-10-02",
+    "date": "2007",
+    "description": "Began developing his television presenting career after his reality television appearance"
+  },
+  {
+    "id": "career-10-03",
+    "date": "2007–2010",
+    "description": "Hosted television programmes including Friend or Foe, The GLO Show and Guinness Greatness TV"
+  },
+  {
+    "id": "career-10-04",
+    "date": "2007 onwards",
+    "description": "Wrote a weekly newspaper column titled Contrast for ThisDay and contributed to other publications"
+  },
+  {
+    "id": "career-10-05",
+    "date": "2011",
+    "description": "Hosted a youth-focused presidential debate broadcast nationally ahead of Nigeria’s general elections"
+  },
+  {
+    "id": "career-10-06",
+    "date": "2013",
+    "description": "Became host of Rubbin’ Minds on Channels Television"
+  },
+  {
+    "id": "career-10-07",
+    "date": "2013",
+    "description": "Co-hosted The Spot on EbonyLife TV"
+  },
+  {
+    "id": "career-10-08",
+    "date": "2016",
+    "description": "Became host of Men’s Corner on EbonyLife TV"
+  },
+  {
+    "id": "career-10-09",
+    "date": "2017",
+    "description": "Announced as host of the revived Big Brother Naija"
+  },
+  {
+    "id": "career-10-10",
+    "date": "2017 onwards",
+    "description": "Continued hosting Big Brother Naija across subsequent seasons"
+  },
+  {
+    "id": "career-10-11",
+    "date": "2025",
+    "description": "Returned as host for Big Brother Naija Season 10"
+  }
+],
   achievements: [
-    '2015 — Won Outstanding TV Presenter of the Year (Male) at the Nigerian Broadcasters Merit Awards',
-    '2021 — Won Most Popular Media Personality (Male) at the NET Honours',
-    '2023 — Recognised again as Most Popular Media Personality (Male) at the NET Honours',
-    'Became one of the most recognisable presenters in Nigerian reality television through Big Brother Naija',
-    'Hosted a nationally broadcast youth-focused presidential debate in 2011',
-    'Built a career spanning television presenting, journalism, public affairs and entertainment',
-  ],
+  {
+    "id": "achievement-10-01",
+    "date": "2015",
+    "description": "Won Outstanding TV Presenter of the Year (Male) at the Nigerian Broadcasters Merit Awards"
+  },
+  {
+    "id": "achievement-10-02",
+    "date": "2021",
+    "description": "Won Most Popular Media Personality (Male) at the NET Honours"
+  },
+  {
+    "id": "achievement-10-03",
+    "date": "2023",
+    "description": "Recognised again as Most Popular Media Personality (Male) at the NET Honours"
+  },
+  {
+    "id": "achievement-10-04",
+    "date": null,
+    "description": "Became one of the most recognisable presenters in Nigerian reality television through Big Brother Naija"
+  },
+  {
+    "id": "achievement-10-05",
+    "date": null,
+    "description": "Hosted a nationally broadcast youth-focused presidential debate in 2011"
+  },
+  {
+    "id": "achievement-10-06",
+    "date": null,
+    "description": "Built a career spanning television presenting, journalism, public affairs and entertainment"
+  }
+],
   professionalDetails: {
     'Full Name': 'Chukwuebuka Obi-Uchendu',
     Nationality: 'Nigerian',
@@ -802,30 +1506,114 @@ const celebrities = [
   biography:
     'Kafayat Oluwatoyin Shafau, professionally known as Kaffy, is a Nigerian dancer, choreographer, dance instructor, fitness coach and creative entrepreneur. She gained international recognition in 2006 when she led her dance group, Imagneto, to complete a 55-hour, 40-minute danceathon at the Nokia Silverbird Danceathon, which contemporary media reports described as a Guinness World Record. Over the years, she has contributed to Nigerian music videos, live performances, television productions and dance education. She founded Imagneto Dance Company and established The Dance Workshop to train and mentor professional dancers. Through her work, Kaffy has helped promote dance as a viable profession and business in Nigeria. She has since expanded into creative direction, wellness education, mentorship and entrepreneurship.',
   career: [
-    'Early 2000s — Began building her professional career through dance, fitness instruction and performances',
-    '2006 — Led Imagneto Dance Company in a 55-hour, 40-minute danceathon at the Nokia Silverbird Danceathon; contemporary media reports described it as a Guinness World Record',
-    '2006 onwards — Gained national recognition through dance performances and choreography for Nigerian music artists',
-    '2000s — Worked on music videos and performances involving artists including P-Square, D’banj, Ruggedman and Adewale Ayuba',
-    '2010s — Became a judge on Malta Guinness Street Dance Africa',
-    '2010s — Served as a faculty member and mentor on Project Fame West Africa',
-    '2010s — Participated as a judge and mentor on Dance with Peter',
-    '2017 — Established The Dance Workshop, a dance convention focused on professional development, mentorship and cultural exchange',
-    '2018 — Received the Special Recognition Award at The Headies',
-    '2021 — Continued expanding her dance education and fitness projects',
-    '2022–2025 — Served as a judge on Dance Naija Dance',
-    '2025 — Marked 25 years of professional experience in dance and entrepreneurship and launched Kaffy Incorporated',
-    '2026 — Announced plans to expand Kaffy Kreative Agency into the United States, with initiatives planned for 2027',
-  ],
+  {
+    "id": "career-11-01",
+    "date": "Early 2000s",
+    "description": "Began building her professional career through dance, fitness instruction and performances"
+  },
+  {
+    "id": "career-11-02",
+    "date": "2006",
+    "description": "Led Imagneto Dance Company in a 55-hour, 40-minute danceathon at the Nokia Silverbird Danceathon; contemporary media reports described it as a Guinness World Record"
+  },
+  {
+    "id": "career-11-03",
+    "date": "2006 onwards",
+    "description": "Gained national recognition through dance performances and choreography for Nigerian music artists"
+  },
+  {
+    "id": "career-11-04",
+    "date": "2000s",
+    "description": "Worked on music videos and performances involving artists including P-Square, D’banj, Ruggedman and Adewale Ayuba"
+  },
+  {
+    "id": "career-11-05",
+    "date": "2010s",
+    "description": "Became a judge on Malta Guinness Street Dance Africa"
+  },
+  {
+    "id": "career-11-06",
+    "date": "2010s",
+    "description": "Served as a faculty member and mentor on Project Fame West Africa"
+  },
+  {
+    "id": "career-11-07",
+    "date": "2010s",
+    "description": "Participated as a judge and mentor on Dance with Peter"
+  },
+  {
+    "id": "career-11-08",
+    "date": "2017",
+    "description": "Established The Dance Workshop, a dance convention focused on professional development, mentorship and cultural exchange"
+  },
+  {
+    "id": "career-11-09",
+    "date": "2018",
+    "description": "Received the Special Recognition Award at The Headies"
+  },
+  {
+    "id": "career-11-10",
+    "date": "2021",
+    "description": "Continued expanding her dance education and fitness projects"
+  },
+  {
+    "id": "career-11-11",
+    "date": "2022–2025",
+    "description": "Served as a judge on Dance Naija Dance"
+  },
+  {
+    "id": "career-11-12",
+    "date": "2025",
+    "description": "Marked 25 years of professional experience in dance and entrepreneurship and launched Kaffy Incorporated"
+  },
+  {
+    "id": "career-11-13",
+    "date": "2026",
+    "description": "Announced plans to expand Kaffy Kreative Agency into the United States, with initiatives planned for 2027"
+  }
+],
   achievements: [
-    '2006 — Led her dance group in a 55-hour, 40-minute danceathon, reported by contemporary media as a Guinness World Record',
-    '2014 — Won Best Female Dancer of the Year at the African Muzik Magazine Awards',
-    '2015 — Won Best Choreographer of the Year at The Beatz Awards',
-    '2016 — Won Best Choreographer of the Year at The Beatz Awards',
-    '2018 — Won Best Choreographer of the Year at The Beatz Awards',
-    '2018 — Received the Special Recognition Award at The Headies, becoming the first dance practitioner to receive the distinction',
-    'Founded Imagneto Dance Company and contributed to the development of professional dance in Nigeria',
-    'Established The Dance Workshop to support dancer education, professional development and cultural exchange',
-  ],
+  {
+    "id": "achievement-11-01",
+    "date": "2006",
+    "description": "Led her dance group in a 55-hour, 40-minute danceathon, reported by contemporary media as a Guinness World Record"
+  },
+  {
+    "id": "achievement-11-02",
+    "date": "2014",
+    "description": "Won Best Female Dancer of the Year at the African Muzik Magazine Awards"
+  },
+  {
+    "id": "achievement-11-03",
+    "date": "2015",
+    "description": "Won Best Choreographer of the Year at The Beatz Awards"
+  },
+  {
+    "id": "achievement-11-04",
+    "date": "2016",
+    "description": "Won Best Choreographer of the Year at The Beatz Awards"
+  },
+  {
+    "id": "achievement-11-05",
+    "date": "2018",
+    "description": "Won Best Choreographer of the Year at The Beatz Awards"
+  },
+  {
+    "id": "achievement-11-06",
+    "date": "2018",
+    "description": "Received the Special Recognition Award at The Headies, becoming the first dance practitioner to receive the distinction"
+  },
+  {
+    "id": "achievement-11-07",
+    "date": null,
+    "description": "Founded Imagneto Dance Company and contributed to the development of professional dance in Nigeria"
+  },
+  {
+    "id": "achievement-11-08",
+    "date": null,
+    "description": "Established The Dance Workshop to support dancer education, professional development and cultural exchange"
+  }
+],
   professionalDetails: {
     'Full Name': 'Kafayat Oluwatoyin Shafau',
     Nationality: 'Nigerian',
@@ -892,28 +1680,104 @@ const celebrities = [
   biography:
     'Oluchi Onweagba-Orlandi is a Nigerian international supermodel, entrepreneur and television personality. Born in Lagos, Nigeria, she rose to prominence in 1998 after winning the inaugural M-Net Face of Africa modelling competition at the age of 17. Her victory earned her an international modelling contract and opened the door to a career spanning major fashion capitals. She has worked with internationally recognised fashion houses including Chanel, Christian Dior, Gucci and Giorgio Armani, and appeared in publications such as Vogue, Elle, Marie Claire and Sports Illustrated Swimsuit. She also became known for her appearances in Victoria’s Secret fashion shows. Beyond modelling, Oluchi has invested in developing African fashion talent through OModel Africa and served as host and executive producer of Africa’s Next Top Model.',
   career: [
-    '1998 — Won the inaugural M-Net Face of Africa modelling competition',
-    '1998 — Received a three-year modelling contract with Elite Model Management',
-    '1999 — Began establishing her international runway and editorial career',
-    'Late 1990s–2000s — Appeared in international fashion publications including Vogue, Elle, i-D, Marie Claire and Allure',
-    '2000 — Made her Victoria’s Secret Fashion Show appearance',
-    '2000s — Walked international runways for fashion houses including Chanel, Christian Dior, Gucci and Giorgio Armani',
-    '2005–2008 — Appeared in the Sports Illustrated Swimsuit editions',
-    '2008 — Expanded into modelling entrepreneurship with the development of OModel Africa in South Africa',
-    '2013 — Hosted and executive-produced Africa’s Next Top Model',
-    '2013–2014 — Used Africa’s Next Top Model to showcase African modelling talent and provide international opportunities for aspiring models',
-    '2010s onwards — Continued international modelling, business and fashion industry activities',
-  ],
+  {
+    "id": "career-12-01",
+    "date": "1998",
+    "description": "Won the inaugural M-Net Face of Africa modelling competition"
+  },
+  {
+    "id": "career-12-02",
+    "date": "1998",
+    "description": "Received a three-year modelling contract with Elite Model Management"
+  },
+  {
+    "id": "career-12-03",
+    "date": "1999",
+    "description": "Began establishing her international runway and editorial career"
+  },
+  {
+    "id": "career-12-04",
+    "date": "Late 1990s–2000s",
+    "description": "Appeared in international fashion publications including Vogue, Elle, i-D, Marie Claire and Allure"
+  },
+  {
+    "id": "career-12-05",
+    "date": "2000",
+    "description": "Made her Victoria’s Secret Fashion Show appearance"
+  },
+  {
+    "id": "career-12-06",
+    "date": "2000s",
+    "description": "Walked international runways for fashion houses including Chanel, Christian Dior, Gucci and Giorgio Armani"
+  },
+  {
+    "id": "career-12-07",
+    "date": "2005–2008",
+    "description": "Appeared in the Sports Illustrated Swimsuit editions"
+  },
+  {
+    "id": "career-12-08",
+    "date": "2008",
+    "description": "Expanded into modelling entrepreneurship with the development of OModel Africa in South Africa"
+  },
+  {
+    "id": "career-12-09",
+    "date": "2013",
+    "description": "Hosted and executive-produced Africa’s Next Top Model"
+  },
+  {
+    "id": "career-12-10",
+    "date": "2013–2014",
+    "description": "Used Africa’s Next Top Model to showcase African modelling talent and provide international opportunities for aspiring models"
+  },
+  {
+    "id": "career-12-11",
+    "date": "2010s onwards",
+    "description": "Continued international modelling, business and fashion industry activities"
+  }
+],
   achievements: [
-    '1998 — Winner of the inaugural M-Net Face of Africa competition',
-    'Secured a three-year modelling contract with Elite Model Management following her Face of Africa victory',
-    'Became one of the Nigerian models to achieve significant international runway recognition',
-    'Walked in multiple Victoria’s Secret Fashion Shows',
-    'Featured in major international fashion publications including Italian Vogue, Elle, Marie Claire and Sports Illustrated Swimsuit',
-    'Worked with internationally recognised fashion brands including Chanel, Christian Dior, Gucci and Giorgio Armani',
-    'Founded OModel Africa to support and develop African modelling talent',
-    '2013 — Hosted and executive-produced Africa’s Next Top Model, creating a platform for aspiring African models',
-  ],
+  {
+    "id": "achievement-12-01",
+    "date": "1998",
+    "description": "Winner of the inaugural M-Net Face of Africa competition"
+  },
+  {
+    "id": "achievement-12-02",
+    "date": null,
+    "description": "Secured a three-year modelling contract with Elite Model Management following her Face of Africa victory"
+  },
+  {
+    "id": "achievement-12-03",
+    "date": null,
+    "description": "Became one of the Nigerian models to achieve significant international runway recognition"
+  },
+  {
+    "id": "achievement-12-04",
+    "date": null,
+    "description": "Walked in multiple Victoria’s Secret Fashion Shows"
+  },
+  {
+    "id": "achievement-12-05",
+    "date": null,
+    "description": "Featured in major international fashion publications including Italian Vogue, Elle, Marie Claire and Sports Illustrated Swimsuit"
+  },
+  {
+    "id": "achievement-12-06",
+    "date": null,
+    "description": "Worked with internationally recognised fashion brands including Chanel, Christian Dior, Gucci and Giorgio Armani"
+  },
+  {
+    "id": "achievement-12-07",
+    "date": null,
+    "description": "Founded OModel Africa to support and develop African modelling talent"
+  },
+  {
+    "id": "achievement-12-08",
+    "date": "2013",
+    "description": "Hosted and executive-produced Africa’s Next Top Model, creating a platform for aspiring African models"
+  }
+],
   professionalDetails: {
     'Full Name': 'Oluchi Onweagba-Orlandi',
     Nationality: 'Nigerian',
@@ -967,20 +1831,64 @@ const celebrities = [
   biography:
     'Victor James Osimhen is a Nigerian professional footballer born in Lagos on 29 December 1998. He plays as a forward for Galatasaray and represents Nigeria internationally.',
   career: [
-    'VfL Wolfsburg — Germany',
-    'Sporting Charleroi — Belgium',
-    'Lille — France',
-    'Napoli — Italy',
-    'Galatasaray — Türkiye',
-  ],
+  {
+    "id": "career-13-01",
+    "date": null,
+    "description": "VfL Wolfsburg — Germany"
+  },
+  {
+    "id": "career-13-02",
+    "date": null,
+    "description": "Sporting Charleroi — Belgium"
+  },
+  {
+    "id": "career-13-03",
+    "date": null,
+    "description": "Lille — France"
+  },
+  {
+    "id": "career-13-04",
+    "date": null,
+    "description": "Napoli — Italy"
+  },
+  {
+    "id": "career-13-05",
+    "date": null,
+    "description": "Galatasaray — Türkiye"
+  }
+],
   achievements: [
-    '2015 FIFA U-17 World Cup Golden Boot winner',
-    '2023 CAF African Player of the Year',
-    '2022–23 Serie A champion with Napoli',
-    '2024–25 Turkish Süper Lig champion with Galatasaray',
-    '2024–25 Turkish Cup winner with Galatasaray',
-    '2025–26 Turkish Süper Lig champion with Galatasaray',
-  ],
+  {
+    "id": "achievement-13-01",
+    "date": null,
+    "description": "2015 FIFA U-17 World Cup Golden Boot winner"
+  },
+  {
+    "id": "achievement-13-02",
+    "date": null,
+    "description": "2023 CAF African Player of the Year"
+  },
+  {
+    "id": "achievement-13-03",
+    "date": null,
+    "description": "2022–23 Serie A champion with Napoli"
+  },
+  {
+    "id": "achievement-13-04",
+    "date": null,
+    "description": "2024–25 Turkish Süper Lig champion with Galatasaray"
+  },
+  {
+    "id": "achievement-13-05",
+    "date": null,
+    "description": "2024–25 Turkish Cup winner with Galatasaray"
+  },
+  {
+    "id": "achievement-13-06",
+    "date": null,
+    "description": "2025–26 Turkish Süper Lig champion with Galatasaray"
+  }
+],
   professionalDetails: {
     'Current Club': 'Galatasaray',
     Position: 'Forward',
@@ -1041,44 +1949,184 @@ const celebrities = [
   biography:
     'Asisat Lamina Oshoala is a Nigerian professional footballer widely regarded as one of Africa’s most successful female footballers. Born on 9 October 1994 in Ikorodu, Lagos State, she plays as a forward and represents the Nigerian national women’s team, the Super Falcons. She rose to international prominence at the 2014 FIFA U-20 Women’s World Cup, where she won both the Golden Ball and Golden Boot. Her professional career has included spells with Liverpool, Arsenal, Dalian Quanjian, FC Barcelona and Bay FC before joining Saudi Arabian club Al Hilal in 2025. During her time at Barcelona, she became the first African woman to score in and win the UEFA Women’s Champions League. She has won the CAF African Women’s Player of the Year award six times and helped Nigeria win four Women’s Africa Cup of Nations titles. Beyond football, she founded the Asisat Oshoala Foundation and the Asisat Oshoala Academy to support girls through sports, education and personal development.',
   career: [
-    '2009–2013 — Developed her football career with FC Robo in Nigeria',
-    '2013–2015 — Played for Rivers Angels, winning domestic recognition and establishing herself as a leading Nigerian forward',
-    '2014 — Won the Golden Ball and Golden Boot at the FIFA U-20 Women’s World Cup in Canada',
-    '2015 — Joined Liverpool Ladies, becoming one of the Nigerian players to compete in the English Women’s Super League',
-    '2016 — Joined Arsenal Ladies',
-    '2016 — Won the FA Women’s Cup with Arsenal',
-    '2017 — Moved to Chinese club Dalian Quanjian',
-    '2017–2018 — Won two Chinese Women’s Super League titles with Dalian',
-    '2019 — Joined FC Barcelona Femení initially on loan before making the transfer permanent',
-    '2019 — Became the first African woman to score in a UEFA Women’s Champions League final',
-    '2021 — Became the first African woman to win the UEFA Women’s Champions League with Barcelona',
-    '2022 — Became the first African player to win the Pichichi Trophy as top scorer in Spain’s Primera División',
-    '2023 — Won another UEFA Women’s Champions League title with Barcelona',
-    '2024 — Transferred to Bay FC in the United States National Women’s Soccer League',
-    '2024 — Represented Nigeria at the Paris Olympic Games',
-    '2025 — Transferred from Bay FC to Saudi Arabian club Al Hilal',
-    '2025 — Helped Nigeria win the 2024 Women’s Africa Cup of Nations, played in Morocco in July 2025',
-    '2026 — Continued her professional career with Al Hilal',
-    '2026 — Graduated with a Master of Science degree in International Sports Management',
-  ],
+  {
+    "id": "career-14-01",
+    "date": "2009–2013",
+    "description": "Developed her football career with FC Robo in Nigeria"
+  },
+  {
+    "id": "career-14-02",
+    "date": "2013–2015",
+    "description": "Played for Rivers Angels, winning domestic recognition and establishing herself as a leading Nigerian forward"
+  },
+  {
+    "id": "career-14-03",
+    "date": "2014",
+    "description": "Won the Golden Ball and Golden Boot at the FIFA U-20 Women’s World Cup in Canada"
+  },
+  {
+    "id": "career-14-04",
+    "date": "2015",
+    "description": "Joined Liverpool Ladies, becoming one of the Nigerian players to compete in the English Women’s Super League"
+  },
+  {
+    "id": "career-14-05",
+    "date": "2016",
+    "description": "Joined Arsenal Ladies"
+  },
+  {
+    "id": "career-14-06",
+    "date": "2016",
+    "description": "Won the FA Women’s Cup with Arsenal"
+  },
+  {
+    "id": "career-14-07",
+    "date": "2017",
+    "description": "Moved to Chinese club Dalian Quanjian"
+  },
+  {
+    "id": "career-14-08",
+    "date": "2017–2018",
+    "description": "Won two Chinese Women’s Super League titles with Dalian"
+  },
+  {
+    "id": "career-14-09",
+    "date": "2019",
+    "description": "Joined FC Barcelona Femení initially on loan before making the transfer permanent"
+  },
+  {
+    "id": "career-14-10",
+    "date": "2019",
+    "description": "Became the first African woman to score in a UEFA Women’s Champions League final"
+  },
+  {
+    "id": "career-14-11",
+    "date": "2021",
+    "description": "Became the first African woman to win the UEFA Women’s Champions League with Barcelona"
+  },
+  {
+    "id": "career-14-12",
+    "date": "2022",
+    "description": "Became the first African player to win the Pichichi Trophy as top scorer in Spain’s Primera División"
+  },
+  {
+    "id": "career-14-13",
+    "date": "2023",
+    "description": "Won another UEFA Women’s Champions League title with Barcelona"
+  },
+  {
+    "id": "career-14-14",
+    "date": "2024",
+    "description": "Transferred to Bay FC in the United States National Women’s Soccer League"
+  },
+  {
+    "id": "career-14-15",
+    "date": "2024",
+    "description": "Represented Nigeria at the Paris Olympic Games"
+  },
+  {
+    "id": "career-14-16",
+    "date": "2025",
+    "description": "Transferred from Bay FC to Saudi Arabian club Al Hilal"
+  },
+  {
+    "id": "career-14-17",
+    "date": "2025",
+    "description": "Helped Nigeria win the 2024 Women’s Africa Cup of Nations, played in Morocco in July 2025"
+  },
+  {
+    "id": "career-14-18",
+    "date": "2026",
+    "description": "Continued her professional career with Al Hilal"
+  },
+  {
+    "id": "career-14-19",
+    "date": "2026",
+    "description": "Graduated with a Master of Science degree in International Sports Management"
+  }
+],
   achievements: [
-    '2014 — FIFA U-20 Women’s World Cup Golden Ball winner',
-    '2014 — FIFA U-20 Women’s World Cup Golden Boot winner with seven goals',
-    '2014, 2016, 2018 and 2024 — Won four Women’s Africa Cup of Nations titles with Nigeria',
-    '2014, 2016, 2017, 2019, 2022 and 2023 — CAF African Women’s Player of the Year, winning the award a record six times',
-    '2015 — BBC Women’s Footballer of the Year',
-    '2016 — FA Women’s Cup winner with Arsenal',
-    '2017 and 2018 — Chinese Women’s Super League champion with Dalian Quanjian',
-    '2021 and 2023 — UEFA Women’s Champions League winner with Barcelona',
-    '2019 — First African woman to score in a UEFA Women’s Champions League final',
-    '2021 — First African woman to win the UEFA Women’s Champions League',
-    '2022 — Primera División top scorer, winning the Pichichi Trophy',
-    '2014 — Received Nigeria’s national honour of Member of the Order of the Niger (MON)',
-    '2025 — Received the national honour of Officer of the Order of the Niger (OON)',
-    'Founded the Asisat Oshoala Foundation to support girls through education and sports',
-    'Established the Asisat Oshoala Academy in partnership with Nike and Women Win',
-    '2026 — Earned an MSc in International Sports Management from the Global Institute of Sport',
-  ],
+  {
+    "id": "achievement-14-01",
+    "date": "2014",
+    "description": "FIFA U-20 Women’s World Cup Golden Ball winner"
+  },
+  {
+    "id": "achievement-14-02",
+    "date": "2014",
+    "description": "FIFA U-20 Women’s World Cup Golden Boot winner with seven goals"
+  },
+  {
+    "id": "achievement-14-03",
+    "date": "2014, 2016, 2018 and 2024",
+    "description": "Won four Women’s Africa Cup of Nations titles with Nigeria"
+  },
+  {
+    "id": "achievement-14-04",
+    "date": "2014, 2016, 2017, 2019, 2022 and 2023",
+    "description": "CAF African Women’s Player of the Year, winning the award a record six times"
+  },
+  {
+    "id": "achievement-14-05",
+    "date": "2015",
+    "description": "BBC Women’s Footballer of the Year"
+  },
+  {
+    "id": "achievement-14-06",
+    "date": "2016",
+    "description": "FA Women’s Cup winner with Arsenal"
+  },
+  {
+    "id": "achievement-14-07",
+    "date": "2017 and 2018",
+    "description": "Chinese Women’s Super League champion with Dalian Quanjian"
+  },
+  {
+    "id": "achievement-14-08",
+    "date": "2021 and 2023",
+    "description": "UEFA Women’s Champions League winner with Barcelona"
+  },
+  {
+    "id": "achievement-14-09",
+    "date": "2019",
+    "description": "First African woman to score in a UEFA Women’s Champions League final"
+  },
+  {
+    "id": "achievement-14-10",
+    "date": "2021",
+    "description": "First African woman to win the UEFA Women’s Champions League"
+  },
+  {
+    "id": "achievement-14-11",
+    "date": "2022",
+    "description": "Primera División top scorer, winning the Pichichi Trophy"
+  },
+  {
+    "id": "achievement-14-12",
+    "date": "2014",
+    "description": "Received Nigeria’s national honour of Member of the Order of the Niger (MON)"
+  },
+  {
+    "id": "achievement-14-13",
+    "date": "2025",
+    "description": "Received the national honour of Officer of the Order of the Niger (OON)"
+  },
+  {
+    "id": "achievement-14-14",
+    "date": null,
+    "description": "Founded the Asisat Oshoala Foundation to support girls through education and sports"
+  },
+  {
+    "id": "achievement-14-15",
+    "date": null,
+    "description": "Established the Asisat Oshoala Academy in partnership with Nike and Women Win"
+  },
+  {
+    "id": "achievement-14-16",
+    "date": "2026",
+    "description": "Earned an MSc in International Sports Management from the Global Institute of Sport"
+  }
+],
   professionalDetails: {
     'Full Name': 'Asisat Lamina Oshoala',
     Nationality: 'Nigerian',
@@ -1157,45 +2205,189 @@ const celebrities = [
   biography:
     'Oluwatobiloba Ayomide Amusan, professionally known as Tobi Amusan, is a Nigerian track-and-field athlete specialising in the 100 metres hurdles. Born on 23 April 1997 in Ijebu Ode, Ogun State, she initially competed in sprinting and long jump before concentrating on hurdling as a teenager. She rose to international prominence through her performances at junior African competitions and the 2015 African Games. In 2022, she became the first Nigerian athlete to win a World Athletics Championships gold medal, setting a 100m hurdles world record of 12.12 seconds in the semi-final in Eugene, Oregon. She also won the Commonwealth Games and Diamond League titles and has become one of Nigeria’s most accomplished track-and-field athletes. Although her world record was broken in August 2026, her 12.12-second performance remains her personal best and the Nigerian national record.',
   career: [
-    '2013 — Began gaining attention in athletics after transitioning from sprinting and long jump to hurdles',
-    '2014 — Won silver in the 100m hurdles at the African Youth Games',
-    '2015 — Won the 100m hurdles title at the African Junior Athletics Championships',
-    '2015 — Won 100m hurdles gold at the African Games in Brazzaville',
-    '2016 — Represented Nigeria at the Rio Olympic Games and reached the semi-finals',
-    '2016 — Began competing for the University of Texas at El Paso (UTEP) in the United States',
-    '2017 — Won the NCAA Division I Outdoor Championships 100m hurdles title',
-    '2018 — Won the 100m hurdles gold medal at the Commonwealth Games in Gold Coast',
-    '2018 — Won the African Championships 100m hurdles title',
-    '2021 — Won the Diamond League 100m hurdles title in Zurich',
-    '2022 — Won the 100m hurdles gold medal at the World Athletics Championships in Oregon',
-    '2022 — Set the 100m hurdles world record of 12.12 seconds in the World Championships semi-final',
-    '2022 — Won the 100m hurdles gold medal at the Commonwealth Games in Birmingham',
-    '2022 — Won the Diamond League 100m hurdles title for a second consecutive year',
-    'March 2024 — Won the 100m hurdles title at the African Games in Accra',
-    '2024 — Set an African and Nigerian indoor 60m hurdles record of 7.75 seconds',
-    '2024 — Won the Diamond League 100m hurdles final in Brussels',
-    '2024 — Represented Nigeria at the Paris Olympic Games',
-    '2025 — Won silver in the 100m hurdles at the World Athletics Championships in Tokyo',
-    '2026 — Won the 100m hurdles title at the African Athletics Championships in Accra with a time of 12.84 seconds',
-    '2026 — Recorded a season-best 12.23 seconds in the 100m hurdles',
-    '27 August 2026 — Finished second in the Zurich Diamond League 100m hurdles race as Masai Russell broke her world record with a time of 12.09 seconds',
-  ],
+  {
+    "id": "career-15-01",
+    "date": "2013",
+    "description": "Began gaining attention in athletics after transitioning from sprinting and long jump to hurdles"
+  },
+  {
+    "id": "career-15-02",
+    "date": "2014",
+    "description": "Won silver in the 100m hurdles at the African Youth Games"
+  },
+  {
+    "id": "career-15-03",
+    "date": "2015",
+    "description": "Won the 100m hurdles title at the African Junior Athletics Championships"
+  },
+  {
+    "id": "career-15-04",
+    "date": "2015",
+    "description": "Won 100m hurdles gold at the African Games in Brazzaville"
+  },
+  {
+    "id": "career-15-05",
+    "date": "2016",
+    "description": "Represented Nigeria at the Rio Olympic Games and reached the semi-finals"
+  },
+  {
+    "id": "career-15-06",
+    "date": "2016",
+    "description": "Began competing for the University of Texas at El Paso (UTEP) in the United States"
+  },
+  {
+    "id": "career-15-07",
+    "date": "2017",
+    "description": "Won the NCAA Division I Outdoor Championships 100m hurdles title"
+  },
+  {
+    "id": "career-15-08",
+    "date": "2018",
+    "description": "Won the 100m hurdles gold medal at the Commonwealth Games in Gold Coast"
+  },
+  {
+    "id": "career-15-09",
+    "date": "2018",
+    "description": "Won the African Championships 100m hurdles title"
+  },
+  {
+    "id": "career-15-10",
+    "date": "2021",
+    "description": "Won the Diamond League 100m hurdles title in Zurich"
+  },
+  {
+    "id": "career-15-11",
+    "date": "2022",
+    "description": "Won the 100m hurdles gold medal at the World Athletics Championships in Oregon"
+  },
+  {
+    "id": "career-15-12",
+    "date": "2022",
+    "description": "Set the 100m hurdles world record of 12.12 seconds in the World Championships semi-final"
+  },
+  {
+    "id": "career-15-13",
+    "date": "2022",
+    "description": "Won the 100m hurdles gold medal at the Commonwealth Games in Birmingham"
+  },
+  {
+    "id": "career-15-14",
+    "date": "2022",
+    "description": "Won the Diamond League 100m hurdles title for a second consecutive year"
+  },
+  {
+    "id": "career-15-15",
+    "date": "March 2024",
+    "description": "Won the 100m hurdles title at the African Games in Accra"
+  },
+  {
+    "id": "career-15-16",
+    "date": "2024",
+    "description": "Set an African and Nigerian indoor 60m hurdles record of 7.75 seconds"
+  },
+  {
+    "id": "career-15-17",
+    "date": "2024",
+    "description": "Won the Diamond League 100m hurdles final in Brussels"
+  },
+  {
+    "id": "career-15-18",
+    "date": "2024",
+    "description": "Represented Nigeria at the Paris Olympic Games"
+  },
+  {
+    "id": "career-15-19",
+    "date": "2025",
+    "description": "Won silver in the 100m hurdles at the World Athletics Championships in Tokyo"
+  },
+  {
+    "id": "career-15-20",
+    "date": "2026",
+    "description": "Won the 100m hurdles title at the African Athletics Championships in Accra with a time of 12.84 seconds"
+  },
+  {
+    "id": "career-15-21",
+    "date": "2026",
+    "description": "Recorded a season-best 12.23 seconds in the 100m hurdles"
+  },
+  {
+    "id": "career-15-22",
+    "date": "27 August 2026",
+    "description": "Finished second in the Zurich Diamond League 100m hurdles race as Masai Russell broke her world record with a time of 12.09 seconds"
+  }
+],
   achievements: [
-    '2015 — African Games 100m hurdles gold medallist',
-    '2017 — NCAA Division I Outdoor Championships 100m hurdles champion',
-    '2018 — Commonwealth Games 100m hurdles gold medallist',
-    '2018 — African Championships 100m hurdles champion',
-    '2021, 2022 and 2024 — Diamond League 100m hurdles champion',
-    '2022 — World Athletics Championships 100m hurdles gold medallist',
-    '2022 — First Nigerian athlete to win a World Athletics Championships gold medal',
-    '2022 — Former world record holder in the 100m hurdles with 12.12 seconds',
-    '2022 — Commonwealth Games 100m hurdles gold medallist',
-    'March 2024 — African Games 100m hurdles gold medallist',
-    '2024 — Set the African and Nigerian indoor 60m hurdles record of 7.75 seconds',
-    '2025 — World Athletics Championships 100m hurdles silver medallist',
-    '2026 — African Athletics Championships 100m hurdles gold medallist',
-    'Holds the Nigerian national record and African record in the outdoor 100m hurdles at 12.12 seconds',
-  ],
+  {
+    "id": "achievement-15-01",
+    "date": "2015",
+    "description": "African Games 100m hurdles gold medallist"
+  },
+  {
+    "id": "achievement-15-02",
+    "date": "2017",
+    "description": "NCAA Division I Outdoor Championships 100m hurdles champion"
+  },
+  {
+    "id": "achievement-15-03",
+    "date": "2018",
+    "description": "Commonwealth Games 100m hurdles gold medallist"
+  },
+  {
+    "id": "achievement-15-04",
+    "date": "2018",
+    "description": "African Championships 100m hurdles champion"
+  },
+  {
+    "id": "achievement-15-05",
+    "date": "2021, 2022 and 2024",
+    "description": "Diamond League 100m hurdles champion"
+  },
+  {
+    "id": "achievement-15-06",
+    "date": "2022",
+    "description": "World Athletics Championships 100m hurdles gold medallist"
+  },
+  {
+    "id": "achievement-15-07",
+    "date": "2022",
+    "description": "First Nigerian athlete to win a World Athletics Championships gold medal"
+  },
+  {
+    "id": "achievement-15-08",
+    "date": "2022",
+    "description": "Former world record holder in the 100m hurdles with 12.12 seconds"
+  },
+  {
+    "id": "achievement-15-09",
+    "date": "2022",
+    "description": "Commonwealth Games 100m hurdles gold medallist"
+  },
+  {
+    "id": "achievement-15-10",
+    "date": "March 2024",
+    "description": "African Games 100m hurdles gold medallist"
+  },
+  {
+    "id": "achievement-15-11",
+    "date": "2024",
+    "description": "Set the African and Nigerian indoor 60m hurdles record of 7.75 seconds"
+  },
+  {
+    "id": "achievement-15-12",
+    "date": "2025",
+    "description": "World Athletics Championships 100m hurdles silver medallist"
+  },
+  {
+    "id": "achievement-15-13",
+    "date": "2026",
+    "description": "African Athletics Championships 100m hurdles gold medallist"
+  },
+  {
+    "id": "achievement-15-14",
+    "date": null,
+    "description": "Holds the Nigerian national record and African record in the outdoor 100m hurdles at 12.12 seconds"
+  }
+],
   professionalDetails: {
     'Full Name': 'Oluwatobiloba Ayomide Amusan',
     Nationality: 'Nigerian',
@@ -1273,44 +2465,184 @@ const celebrities = [
   biography:
     'Anthony Oluwafemi Olaseni Joshua, professionally known as Anthony Joshua or AJ, is a British professional heavyweight boxer of Nigerian heritage. Born on 15 October 1989 in Watford, Hertfordshire, England, he developed an interest in boxing as a teenager after returning to the United Kingdom from Nigeria. He rose to international prominence after winning heavyweight gold at the 2012 London Olympic Games. Turning professional in 2013, Joshua became one of the most commercially successful heavyweight boxers of his generation. He has held the IBF, WBA, WBO and IBO heavyweight championships during his career and became a two-time unified heavyweight world champion. His notable professional victories include wins over Wladimir Klitschko, Joseph Parker and Andy Ruiz Jr. He continues to compete at the highest level of professional boxing.',
   career: [
-    '2007 — Began boxing training after taking up the sport as a teenager',
-    '2010 — Won the senior ABA Championships in the super-heavyweight division',
-    '2011 — Won silver at the World Amateur Boxing Championships in Baku',
-    '2012 — Won super-heavyweight gold at the London Olympic Games',
-    '5 October 2013 — Made his professional boxing debut against Emanuele Leo, winning by first-round knockout',
-    '2014 — Won the Commonwealth heavyweight title',
-    '2015 — Won the WBC International heavyweight title',
-    '2016 — Defeated Charles Martin to win the IBF heavyweight world championship',
-    '2017 — Defeated Wladimir Klitschko at Wembley Stadium to win the WBA (Super) and IBO heavyweight titles',
-    '2018 — Defeated Joseph Parker to win the WBO heavyweight championship and unify three major world titles',
-    '2019 — Suffered his first professional defeat against Andy Ruiz Jr. in New York',
-    '2019 — Defeated Andy Ruiz Jr. in their rematch in Saudi Arabia, reclaiming the WBA, IBF and WBO heavyweight titles',
-    '2020 — Defended his unified heavyweight titles against Kubrat Pulev',
-    '2021 — Lost his unified heavyweight championships to Oleksandr Usyk',
-    '2022 — Lost the rematch against Oleksandr Usyk in Jeddah',
-    '2023 — Returned to winning form with victories over Jermaine Franklin, Robert Helenius and Otto Wallin',
-    '2024 — Defeated Francis Ngannou by knockout in Riyadh',
-    'September 2024 — Lost to Daniel Dubois in an IBF heavyweight title fight at Wembley Stadium',
-    'December 2025 — Defeated Jake Paul by knockout in Miami',
-    '25 July 2026 — Defeated Kristian Prenga by second-round knockout at the Jeddah Superdome in Saudi Arabia',
-    '11 December 2026 — Scheduled to face Tyson Fury at Principality Stadium in Cardiff, Wales',
-  ],
+  {
+    "id": "career-16-01",
+    "date": "2007",
+    "description": "Began boxing training after taking up the sport as a teenager"
+  },
+  {
+    "id": "career-16-02",
+    "date": "2010",
+    "description": "Won the senior ABA Championships in the super-heavyweight division"
+  },
+  {
+    "id": "career-16-03",
+    "date": "2011",
+    "description": "Won silver at the World Amateur Boxing Championships in Baku"
+  },
+  {
+    "id": "career-16-04",
+    "date": "2012",
+    "description": "Won super-heavyweight gold at the London Olympic Games"
+  },
+  {
+    "id": "career-16-05",
+    "date": "5 October 2013",
+    "description": "Made his professional boxing debut against Emanuele Leo, winning by first-round knockout"
+  },
+  {
+    "id": "career-16-06",
+    "date": "2014",
+    "description": "Won the Commonwealth heavyweight title"
+  },
+  {
+    "id": "career-16-07",
+    "date": "2015",
+    "description": "Won the WBC International heavyweight title"
+  },
+  {
+    "id": "career-16-08",
+    "date": "2016",
+    "description": "Defeated Charles Martin to win the IBF heavyweight world championship"
+  },
+  {
+    "id": "career-16-09",
+    "date": "2017",
+    "description": "Defeated Wladimir Klitschko at Wembley Stadium to win the WBA (Super) and IBO heavyweight titles"
+  },
+  {
+    "id": "career-16-10",
+    "date": "2018",
+    "description": "Defeated Joseph Parker to win the WBO heavyweight championship and unify three major world titles"
+  },
+  {
+    "id": "career-16-11",
+    "date": "2019",
+    "description": "Suffered his first professional defeat against Andy Ruiz Jr. in New York"
+  },
+  {
+    "id": "career-16-12",
+    "date": "2019",
+    "description": "Defeated Andy Ruiz Jr. in their rematch in Saudi Arabia, reclaiming the WBA, IBF and WBO heavyweight titles"
+  },
+  {
+    "id": "career-16-13",
+    "date": "2020",
+    "description": "Defended his unified heavyweight titles against Kubrat Pulev"
+  },
+  {
+    "id": "career-16-14",
+    "date": "2021",
+    "description": "Lost his unified heavyweight championships to Oleksandr Usyk"
+  },
+  {
+    "id": "career-16-15",
+    "date": "2022",
+    "description": "Lost the rematch against Oleksandr Usyk in Jeddah"
+  },
+  {
+    "id": "career-16-16",
+    "date": "2023",
+    "description": "Returned to winning form with victories over Jermaine Franklin, Robert Helenius and Otto Wallin"
+  },
+  {
+    "id": "career-16-17",
+    "date": "2024",
+    "description": "Defeated Francis Ngannou by knockout in Riyadh"
+  },
+  {
+    "id": "career-16-18",
+    "date": "September 2024",
+    "description": "Lost to Daniel Dubois in an IBF heavyweight title fight at Wembley Stadium"
+  },
+  {
+    "id": "career-16-19",
+    "date": "December 2025",
+    "description": "Defeated Jake Paul by knockout in Miami"
+  },
+  {
+    "id": "career-16-20",
+    "date": "25 July 2026",
+    "description": "Defeated Kristian Prenga by second-round knockout at the Jeddah Superdome in Saudi Arabia"
+  },
+  {
+    "id": "career-16-21",
+    "date": "11 December 2026",
+    "description": "Scheduled to face Tyson Fury at Principality Stadium in Cardiff, Wales"
+  }
+],
   achievements: [
-    '2012 — Olympic super-heavyweight gold medallist at the London Olympic Games',
-    '2011 — World Amateur Boxing Championships silver medallist',
-    '2014 — Commonwealth heavyweight champion',
-    '2016 — Won his first professional world title, the IBF heavyweight championship',
-    '2017 — Defeated Wladimir Klitschko in one of the most significant heavyweight fights of his generation',
-    '2017 — Won The Ring magazine Fighter of the Year recognition',
-    '2017 — Won the BBC Sports Personality of the Year award',
-    '2018 — Became unified WBA, IBF and WBO heavyweight champion after defeating Joseph Parker',
-    '2019 — Regained the unified heavyweight championships after defeating Andy Ruiz Jr.',
-    'Became a two-time unified heavyweight world champion',
-    'Held the IBF, WBA, WBO and IBO heavyweight championships during his professional career',
-    '2018 — Appointed Officer of the Order of the British Empire (OBE)',
-    '2025 — Defeated Jake Paul in a high-profile crossover boxing event',
-    '2026 — Improved his professional record to 30 wins, 4 losses and 27 knockouts after defeating Kristian Prenga',
-  ],
+  {
+    "id": "achievement-16-01",
+    "date": "2012",
+    "description": "Olympic super-heavyweight gold medallist at the London Olympic Games"
+  },
+  {
+    "id": "achievement-16-02",
+    "date": "2011",
+    "description": "World Amateur Boxing Championships silver medallist"
+  },
+  {
+    "id": "achievement-16-03",
+    "date": "2014",
+    "description": "Commonwealth heavyweight champion"
+  },
+  {
+    "id": "achievement-16-04",
+    "date": "2016",
+    "description": "Won his first professional world title, the IBF heavyweight championship"
+  },
+  {
+    "id": "achievement-16-05",
+    "date": "2017",
+    "description": "Defeated Wladimir Klitschko in one of the most significant heavyweight fights of his generation"
+  },
+  {
+    "id": "achievement-16-06",
+    "date": "2017",
+    "description": "Won The Ring magazine Fighter of the Year recognition"
+  },
+  {
+    "id": "achievement-16-07",
+    "date": "2017",
+    "description": "Won the BBC Sports Personality of the Year award"
+  },
+  {
+    "id": "achievement-16-08",
+    "date": "2018",
+    "description": "Became unified WBA, IBF and WBO heavyweight champion after defeating Joseph Parker"
+  },
+  {
+    "id": "achievement-16-09",
+    "date": "2019",
+    "description": "Regained the unified heavyweight championships after defeating Andy Ruiz Jr."
+  },
+  {
+    "id": "achievement-16-10",
+    "date": null,
+    "description": "Became a two-time unified heavyweight world champion"
+  },
+  {
+    "id": "achievement-16-11",
+    "date": null,
+    "description": "Held the IBF, WBA, WBO and IBO heavyweight championships during his professional career"
+  },
+  {
+    "id": "achievement-16-12",
+    "date": "2018",
+    "description": "Appointed Officer of the Order of the British Empire (OBE)"
+  },
+  {
+    "id": "achievement-16-13",
+    "date": "2025",
+    "description": "Defeated Jake Paul in a high-profile crossover boxing event"
+  },
+  {
+    "id": "achievement-16-14",
+    "date": "2026",
+    "description": "Improved his professional record to 30 wins, 4 losses and 27 knockouts after defeating Kristian Prenga"
+  }
+],
   professionalDetails: {
     'Full Name': 'Anthony Oluwafemi Olaseni Joshua',
     Nickname: 'AJ',

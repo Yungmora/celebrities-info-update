@@ -41,31 +41,67 @@ function CelebrityProfile({ celebrity, onBack }) {
           <p>{celebrity.biography || 'Biography information has not yet been added.'}</p>
         </section>
 
-        <section className="profile-section">
-          <h2>Career History</h2>
-          {celebrity.career.length > 0 ? (
-            <ul>
-              {celebrity.career.map((item, index) => (
-                <li key={index}>{item}</li>
-              ))}
-            </ul>
-          ) : (
-            <p>Career information has not yet been added.</p>
-          )}
-        </section>
+       
 
-        <section className="profile-section">
-          <h2>Achievements and Recognition</h2>
-          {celebrity.achievements.length > 0 ? (
-            <ul>
-              {celebrity.achievements.map((item, index) => (
-                <li key={index}>{item}</li>
-              ))}
-            </ul>
-          ) : (
-            <p>Achievements have not yet been added.</p>
-          )}
-        </section>
+<section className="profile-section">
+  <h2>Career History</h2>
+  {celebrity.career.length > 0 ? (
+    <ul>
+      {celebrity.career.map((item, index) => (
+        <li
+          key={
+            typeof item === 'string'
+              ? `career-${celebrity.id}-${index}`
+              : item.id
+          }
+        >
+          {typeof item === 'string'
+            ? item
+            : (
+              <>
+                <strong>{item.date}</strong> — {item.description}
+              </>
+            )}
+        </li>
+      ))}
+    </ul>
+  ) : (
+    <p>Career information has not yet been added.</p>
+  )}
+</section>
+
+
+
+       
+
+<section className="profile-section">
+  <h2>Achievements and Recognition</h2>
+  {celebrity.achievements.length > 0 ? (
+    <ul>
+      {celebrity.achievements.map((item, index) => (
+        <li
+          key={
+            typeof item === 'string'
+              ? `achievement-${celebrity.id}-${index}`
+              : item.id
+          }
+        >
+          {typeof item === 'string'
+            ? item
+            : (
+              <>
+                <strong>{item.date}</strong> — {item.description}
+              </>
+            )}
+        </li>
+      ))}
+    </ul>
+  ) : (
+    <p>Achievements have not yet been added.</p>
+  )}
+</section>
+
+
 
         <section className="profile-section">
           <h2>Professional Information</h2>
