@@ -1,6 +1,4 @@
-
 const celebrities = [
-  
 {
   id: 1,
   name: 'Genevieve Nnaji',
@@ -10,7 +8,7 @@ const celebrities = [
   status: 'Living',
   image: '',
   biography:
-    'Genevieve Nnaji is a Nigerian actress, film producer and director widely regarded as one of the influential figures in Nollywood. She began her acting career as a child in the television series Ripples and made her feature film debut in Most Wanted in 1998. Over the years, she became known for her performances in Nigerian and international productions. In 2018, she made her directorial debut with Lionheart, which became the first Nigerian film acquired by Netflix.',
+    'Genevieve Nnaji is a Nigerian actress, film producer and director widely regarded as one of the influential figures in Nollywood. She began her acting career as a child in the television series Ripples and made her feature film debut in Most Wanted in 1998. Over the years, she became known for her performances in Nigerian and international productions. In 2018, she made her directorial debut with Lionheart, which became the first Netflix original film from Nigeria.',
   career: [
     '1980s — Appeared as a child actor in the Nigerian television series Ripples',
     '1998 — Made her feature film debut in Most Wanted',
@@ -19,13 +17,13 @@ const celebrities = [
     '2013 — Appeared in Half of a Yellow Sun',
     '2015 — Produced and starred in Road to Yesterday',
     '2018 — Directed, produced and starred in Lionheart',
-    '2018 — Lionheart became the first Nigerian film acquired by Netflix',
+    '2018 — Lionheart became the first Netflix original film from Nigeria',
     '2023 — Served as executive producer of I Do Not Come to You by Chance',
   ],
   achievements: [
     '2005 — Africa Movie Academy Award for Best Actress in a Leading Role',
     '2011 — Honoured with the national award Member of the Order of the Federal Republic (MFR)',
-    '2018 — Lionheart became the first Nigerian film acquired by Netflix',
+    '2018 — Lionheart became the first Netflix original film from Nigeria',
     '2019 — Lionheart became Nigeria’s first submission for the Academy Award for Best International Feature Film',
     '2026 — Honoured at the Red Sea Film Foundation’s Women in Cinema Gala during the Cannes Film Festival',
   ],
@@ -69,10 +67,13 @@ const celebrities = [
       title: 'RFLD — Genevieve Nnaji Profile',
       url: 'https://rflgd.org/rfld-tracker-platform/icons/genevieve-nnaji/'
     },
+    {
+      title: 'Netflix — Lionheart, Nigeria’s First Netflix Original Film',
+      url: 'https://about.netflix.com/en/news/netflix-acquires-worldwide-rights-to-lionheart'
+    },
   ],
 },
 
- 
 {
   id: 2,
   name: 'Ramsey Nouah',
@@ -97,7 +98,6 @@ const celebrities = [
   ],
   achievements: [
     '2010 — Africa Movie Academy Award for Best Actor in a Leading Role for The Figurine',
-    '2016 — Best Actor recognition at the AFRIFF Global Awards for 76',
     '2020 — Africa Movie Academy Award for Best Actor in a Supporting Role for Living in Bondage: Breaking Free',
     '2020 — Africa Magic Viewers’ Choice Award for Best Director for Living in Bondage: Breaking Free',
     '2022 — Africa Magic Viewers’ Choice Award for Best Director for Rattlesnake: The Ahanna Story',
@@ -135,7 +135,6 @@ const celebrities = [
   ],
 },
 
-
 {
   id: 3,
   name: 'Funke Akindele',
@@ -160,11 +159,11 @@ const celebrities = [
   ],
   achievements: [
     '2009 — Africa Movie Academy Award for Best Actress in a Leading Role for Jenifa',
+    '2014 — Africa Magic Viewers’ Choice Award for Best Actress in a Comedy',
     '2016 — Africa Magic Viewers’ Choice Award for Best Actress in a Comedy',
     '2017 — Africa Magic Viewers’ Choice Award for Best Actress in a Comedy',
     '2020 — Africa Magic Viewers’ Choice Award for Best Actress in a Comedy',
     '2022 — Africa Magic Viewers’ Choice Award for Best Actress in a Comedy',
-    '2024 — Recognised at the Africa Cinema Summit Legacy Awards for her contribution to African cinema',
     '2024 — Appointed UNAIDS National Goodwill Ambassador for Nigeria',
     '2026 — Received four National Film and Video Censors Board awards recognising her box-office achievements',
   ],
@@ -186,7 +185,7 @@ const celebrities = [
       title: 'Receives Four National Film and Video Censors Board Awards',
       date: '28 February 2026',
       description:
-        'The National Film and Video Censors Board presented Funke Akindele with four awards recognising her box-office achievements, including recognition associated with Omo Ghetto, Everybody Loves Jenifa and Behind the Scenes.',
+        'The National Film and Video Censors Board presented Funke Akindele with four awards recognising her box-office achievements and contributions to the Nigerian film industry.',
     },
   ],
   sources: [
@@ -206,13 +205,8 @@ const celebrities = [
       title: 'African Movie Database — Funke Akindele',
       url: 'https://africanmoviedb.com/person/funke-akindele-olufunke-ayotunde'
     },
-    {
-      title: 'The Hollywood Reporter — Funke Akindele',
-      url: 'https://www.hollywoodreporter.com/'
-    },
   ],
 },
-
 
 {
   id: 4,
@@ -229,18 +223,15 @@ const celebrities = [
     '1980 — Received professional broadcasting training at the BBC',
     '1980s — Rose to national prominence portraying Okonkwo in the television adaptation of Things Fall Apart',
     '1987 — Became the pioneer director of ABS 3 FM Stereo in Enugu',
-    '1995 — Appeared in Ikuku, one of his early Nigerian home-video film productions',
     '1999 — Featured in the epic film Igodo',
     '2000s — Appeared in several Nollywood productions, including Rituals and Billionaire’s Club',
     '2018 — Played Chief Ernest Obiagu in Genevieve Nnaji’s Lionheart',
-    '2020 — Received the African Film Legend Award at the African Film Festival',
     '2026 — Passed away at the age of 79, leaving behind a lasting contribution to Nigerian broadcasting and cinema',
   ],
   achievements: [
     '2003 — Received the national honour of Member of the Order of the Niger (MON)',
     '2014 — Received the Africa Magic Viewers’ Choice Awards Industry Merit Award',
     'Received a Lifetime Achievement Award from the Africa Film Academy',
-    '2020 — Honoured with the African Film Legend Award at the African Film Festival',
     'Recognised for his iconic portrayal of Okonkwo in Things Fall Apart',
     'Remembered as one of the influential veteran figures in Nigerian cinema and broadcasting',
   ],
@@ -291,7 +282,6 @@ const celebrities = [
   ],
 },
 
- 
 {
   id: 5,
   name: 'David Adedeji Adeleke',
@@ -310,11 +300,13 @@ const celebrities = [
     '2020 — Released A Better Time',
     '2023 — Released Timeless',
     '2025 — Released 5ive',
+    '31 July 2026 — Released Oriadé, his sixth studio album, a 13-track project',
   ],
   achievements: [
     '2012 — Next Rated winner at The Headies',
     '2018 — BET Award for Best International Act',
-    '2024 — Three Grammy nominations for Timeless, FEEL and UNAVAILABLE',
+    '2024 — Received three Grammy nominations for Timeless, FEEL and UNAVAILABLE',
+    '2026 — Released Oriadé, his sixth studio album, through Sony Music Entertainment UK',
   ],
   professionalDetails: {
     'Musical Role': 'Singer, Songwriter and Record Producer',
@@ -326,8 +318,18 @@ const celebrities = [
     'Record Label Founded': 'Davido Music Worldwide (DMW)',
     'Active Since': '2011',
   },
-  updates: [],
+  updates: [
+    {
+      title: 'Releases Sixth Studio Album Oriadé',
+      date: '31 July 2026',
+      description: 'Davido released Oriadé, a 13-track sixth studio album, through Sony Music Entertainment UK.',
+    },
+  ],
   sources: [
+    {
+      title: 'Sony Music Canada — Davido Releases Sixth Studio Album Oriadé',
+      url: 'https://www.sonymusic.ca/press_release/davido-releases-sixth-studio-album-oriade-and-focus-track-tell-everybody-ft-leon-thomas'
+    },
     {
       title: 'Davido — Official Website',
       url: 'https://www.iamdavido.com/'
@@ -351,7 +353,6 @@ const celebrities = [
   ],
 },
 
- 
 {
   id: 6,
   name: 'Burna Boy',
@@ -361,19 +362,19 @@ const celebrities = [
   status: 'Living',
   image: '',
   biography:
-    'Damini Ebunoluwa Ogulu, professionally known as Burna Boy, is a Nigerian singer, songwriter and record producer. Born on 2 July 1991 in Port Harcourt, Rivers State, he is widely recognised for developing an internationally influential Afro-fusion sound that blends Afrobeats, reggae, dancehall, hip-hop and other musical influences. He gained mainstream recognition in 2012 with his breakthrough single Like to Party and released his debut studio album L.I.F.E in 2013. His international profile grew significantly through albums including African Giant, Twice as Tall, Love, Damini and I Told Them... In 2021, he won his first Grammy Award for Twice as Tall. He continues to expand his musical catalogue and international presence.',
+    'Damini Ebunoluwa Ogulu, professionally known as Burna Boy, is a Nigerian singer, songwriter and record producer. Born on 2 July 1991 in Port Harcourt, Rivers State, he is recognised internationally for his Afro-fusion sound, which blends Afrobeats, reggae, dancehall, hip-hop and other musical influences. He gained mainstream recognition in 2012 with his breakthrough single Like to Party and released his debut studio album L.I.F.E in 2013. His international career expanded through albums including African Giant, Twice as Tall, Love, Damini, I Told Them... and No Sign of Weakness. In 2021, he won the Grammy Award for Best Global Music Album for Twice as Tall. He continues to release music and perform internationally.',
   career: [
     '2012 — Gained mainstream recognition with the breakthrough single Like to Party',
     '2013 — Released his debut studio album L.I.F.E',
     '2015 — Released his second studio album On a Spaceship',
-    '2018 — Released the Outside album, featuring the hit single Ye',
+    '2018 — Released Outside, featuring the hit single Ye',
     '2019 — Released African Giant, strengthening his international recognition',
     '2020 — Released Twice as Tall, executive-produced by Diddy',
-    '2021 — Won his first Grammy Award for Twice as Tall',
+    '2021 — Won the Grammy Award for Best Global Music Album for Twice as Tall',
     '2022 — Released Love, Damini, featuring the hit single Last Last',
     '2023 — Released I Told Them..., which reached No. 1 on the UK Official Albums Chart',
     '2025 — Released his seventh studio album No Sign of Weakness',
-    '2026 — Released Bigger, associated with GTA VI: The Album',
+    '2026 — Released “Dai Dai” with Shakira, the official FIFA World Cup 2026 song; “Bigger” appeared on GTA VI: The Album',
   ],
   achievements: [
     '2019 — BET Award for Best International Act',
@@ -382,8 +383,9 @@ const celebrities = [
     '2021 — Grammy Award for Best Global Music Album for Twice as Tall',
     '2021 — BET Award for Best International Act',
     '2023 — BET Award for Best International Act',
-    '2023 — Became the first international Afrobeats artist to achieve a UK No. 1 album with I Told Them...',
-    '2026 — Grammy nominations for Best Global Music Album for No Sign of Weakness and Best African Music Performance for Love',
+    '2026 — Received 68th Grammy Awards nominations for Best Global Music Album (No Sign of Weakness) and Best African Music Performance (Love)',
+    '2027 — Received a 69th Grammy Awards nomination for Best Global Music Performance for Dai Dai, featuring Shakira',
+    'As of December 2026 — One Grammy win from 14 career nominations, including the 2027 nomination for “Dai Dai”',
   ],
   professionalDetails: {
     'Full Name': 'Damini Ebunoluwa Ogulu',
@@ -396,34 +398,51 @@ const celebrities = [
     'Breakthrough Single': 'Like to Party (2012)',
     'Debut Album': 'L.I.F.E (2013)',
     'Grammy-winning Album': 'Twice as Tall (2020)',
+    'Latest Studio Album': 'No Sign of Weakness (2025)',
     'Years Active': '2010–Present',
   },
   updates: [
     {
-      title: 'Releases Bigger',
-      date: '19 November 2026',
+      title: 'Receives 2027 Grammy Nomination',
+      date: '16 November 2026',
       description:
-        'Burna Boy released Bigger, a single associated with GTA VI: The Album. The release is listed on his Apple Music artist catalogue.',
+        'Burna Boy received a nomination for Best Global Music Performance at the 69th Grammy Awards for Dai Dai, his collaboration with Shakira. The awards ceremony is scheduled for February 2027.',
     },
     {
-      title: 'Receives Two Grammy Nominations for the 2026 Awards',
+      title: 'Releases Bigger for GTA VI: The Album',
+      date: '20 November 2026',
+      description:
+        'Burna Boy’s track “Bigger” was included on the official Grand Theft Auto VI: The Album soundtrack, released on 20 November 2026.',
+    },
+    {
+      title: 'Releases 2026 Music',
+      date: '2026',
+      description:
+        'His 2026 releases include Dai Dai, which later earned a 2027 Grammy nomination.',
+    },
+    {
+      title: 'Receives Two Nominations at the 2026 Grammy Awards',
       date: '2025',
       description:
-        'No Sign of Weakness received a nomination for Best Global Music Album, while Love received a nomination for Best African Music Performance at the 68th Grammy Awards.',
+        'At the 68th Grammy Awards, No Sign of Weakness was nominated for Best Global Music Album, while Love was nominated for Best African Music Performance. The ceremony took place in 2026.',
     },
   ],
   sources: [
     {
-      title: 'Official Charts — Burna Boy Artist Profile and Chart History',
-      url: 'https://www.officialcharts.com/artist/29059/burna-boy/'
-    },
-    {
-      title: 'GRAMMY — Burna Boy Artist Profile',
+      title: 'GRAMMY — Burna Boy Official Artist Profile and Awards',
       url: 'https://www.grammy.com/artists/burna-boy/251682'
     },
     {
-      title: 'GRAMMY — Twice as Tall Wins Best Global Music Album',
-      url: 'https://www.grammy.com/news/burna-boy-wins-best-global-music-album-twice-tall-2021-grammy-awards-show/'
+      title: 'GRAMMY — No Sign of Weakness Nominations',
+      url: 'https://www.grammy.com/albums/no-sign-of-weakness/'
+    },
+    {
+      title: 'Apple Music — Burna Boy Official Artist Catalogue',
+      url: 'https://music.apple.com/us/artist/burna-boy/591899010'
+    },
+    {
+      title: 'Official Charts — Burna Boy Artist Profile and Chart History',
+      url: 'https://www.officialcharts.com/artist/29059/burna-boy/'
     },
     {
       title: 'BET — Burna Boy Wins Best International Act, 2019',
@@ -434,13 +453,16 @@ const celebrities = [
       url: 'https://www.bet.com/bet-awards/articles/erlxre/bet-awards-burna-boy-2023-wins-best-international-act'
     },
     {
-      title: 'Apple Music — Burna Boy Artist Catalogue',
-      url: 'https://music.apple.com/us/artist/burna-boy/591899010'
+      title: 'FIFA — Shakira and Burna Boy Release Official World Cup 2026 Song Dai Dai',
+      url: 'https://legal.fifa.com/organisation/media-releases/shakira-burna-boy-dai-dai-official-world-cup-2026'
+    },
+    {
+      title: 'Rockstar Games — Grand Theft Auto VI: The Album',
+      url: 'https://www.rockstargames.com/VI/credits'
     },
   ],
 },
 
-  
 {
   id: 7,
   name: 'Tiwa Savage',
@@ -469,18 +491,14 @@ const celebrities = [
     '2023 — Performed at the Coronation Concert for King Charles III at Windsor Castle',
     '2024 — Made her leading feature-film debut in Water and Garri and released its original soundtrack',
     '2025 — Released her fourth studio album This One Is Personal',
-    '2026 — Released the single TENSION on 27 November',
+    '2026 — Appeared on the single TENSION, released on 27 November',
   ],
   achievements: [
-    '2014 — Best Female at the MTV Africa Music Awards',
-    '2017 — Best Female West Africa at the All Africa Music Awards',
     '2018 — Best African Act at the MTV Europe Music Awards, becoming the first woman to win the category',
     '2018 — Became the first African female artist to sell out London’s Indigo at The O2',
-    '2019 — Best Female West Africa at the All Africa Music Awards',
     '2019 — Featured on Beyoncé’s The Lion King: The Gift soundtrack',
     '2017 — Included in BBC 100 Women, recognising influential and inspiring women',
     '2022 — Received an honorary degree from the University of Kent',
-    '2024 — Recognised for her contribution to music and film through Water and Garri',
   ],
   professionalDetails: {
     'Full Name': 'Tiwatope Omolara Savage',
@@ -488,7 +506,7 @@ const celebrities = [
     Nationality: 'Nigerian',
     'Date of Birth': '5 February 1980',
     'Place of Birth': 'Lagos State, Nigeria',
-    Education: 'University of Kent and Berklee College of Music',
+    Education: 'Business Administration degree, University of Kent; Professional Music diploma, Berklee College of Music',
     Genre: 'Afrobeats, Afropop, R&B, Soul and Pop',
     'Former Record Label': 'Mavin Records',
     'International Record Label': 'Motown Records / Universal Music Group',
@@ -499,10 +517,10 @@ const celebrities = [
   },
   updates: [
     {
-      title: 'Releases TENSION',
+      title: 'Appears on TENSION',
       date: '27 November 2026',
       description:
-        'Tiwa Savage released TENSION, a new single listed in her Apple Music catalogue.',
+        'Tiwa Savage appeared alongside Jux and Shoday on TENSION, a single listed in her Apple Music catalogue.',
     },
   ],
   sources: [
@@ -529,7 +547,6 @@ const celebrities = [
   ],
 },
 
- 
 {
   id: 8,
   name: 'Basketmouth',
@@ -623,7 +640,6 @@ const celebrities = [
   ],
 },
 
-  
 {
   id: 9,
   name: 'Bovi',
@@ -703,7 +719,6 @@ const celebrities = [
   ],
 },
 
-  
 {
   id: 10,
   name: 'Ebuka Obi-Uchendu',
@@ -776,7 +791,6 @@ const celebrities = [
   ],
 },
 
- 
 {
   id: 11,
   name: 'Kaffy',
@@ -786,10 +800,10 @@ const celebrities = [
   status: 'Living',
   image: '',
   biography:
-    'Kafayat Oluwatoyin Shafau, professionally known as Kaffy, is a Nigerian dancer, choreographer, dance instructor, fitness coach and creative entrepreneur. She gained international recognition in 2006 when she led her dance group, Imagneto, to break the Guinness World Record for the longest dance party at the Nokia Silverbird Danceathon, completing 55 hours and 40 minutes. Over the years, she has contributed to Nigerian music videos, live performances, television productions and dance education. She founded Imagneto Dance Company and established The Dance Workshop to train and mentor professional dancers. Through her work, Kaffy has helped promote dance as a viable profession and business in Nigeria. She has since expanded into creative direction, wellness education, mentorship and entrepreneurship.',
+    'Kafayat Oluwatoyin Shafau, professionally known as Kaffy, is a Nigerian dancer, choreographer, dance instructor, fitness coach and creative entrepreneur. She gained international recognition in 2006 when she led her dance group, Imagneto, to complete a 55-hour, 40-minute danceathon at the Nokia Silverbird Danceathon, which contemporary media reports described as a Guinness World Record. Over the years, she has contributed to Nigerian music videos, live performances, television productions and dance education. She founded Imagneto Dance Company and established The Dance Workshop to train and mentor professional dancers. Through her work, Kaffy has helped promote dance as a viable profession and business in Nigeria. She has since expanded into creative direction, wellness education, mentorship and entrepreneurship.',
   career: [
     'Early 2000s — Began building her professional career through dance, fitness instruction and performances',
-    '2006 — Led Imagneto Dance Company to set a Guinness World Record for the longest dance party at the Nokia Silverbird Danceathon',
+    '2006 — Led Imagneto Dance Company in a 55-hour, 40-minute danceathon at the Nokia Silverbird Danceathon; contemporary media reports described it as a Guinness World Record',
     '2006 onwards — Gained national recognition through dance performances and choreography for Nigerian music artists',
     '2000s — Worked on music videos and performances involving artists including P-Square, D’banj, Ruggedman and Adewale Ayuba',
     '2010s — Became a judge on Malta Guinness Street Dance Africa',
@@ -803,7 +817,7 @@ const celebrities = [
     '2026 — Announced plans to expand Kaffy Kreative Agency into the United States, with initiatives planned for 2027',
   ],
   achievements: [
-    '2006 — Led her dance group to set the Guinness World Record for the longest dance party, with a recorded duration of 55 hours and 40 minutes',
+    '2006 — Led her dance group in a 55-hour, 40-minute danceathon, reported by contemporary media as a Guinness World Record',
     '2014 — Won Best Female Dancer of the Year at the African Muzik Magazine Awards',
     '2015 — Won Best Choreographer of the Year at The Beatz Awards',
     '2016 — Won Best Choreographer of the Year at The Beatz Awards',
@@ -822,7 +836,7 @@ const celebrities = [
     'Business Enterprise': 'Kaffy Incorporated',
     'Creative Agency': 'The Kaffy Kreative Agency',
     'Dance Convention': 'The Dance Workshop',
-    'Notable Achievement': 'Guinness World Record for Longest Dance Party (2006)',
+    'Notable Achievement': '55-hour, 40-minute danceathon (2006; reported at the time as a Guinness World Record)',
     'Dance Duration Record': '55 hours and 40 minutes',
     'Television Roles': 'Judge and mentor on dance and talent competitions',
     'Other Fields': 'Fitness, Wellness, Creative Direction and Mentorship',
@@ -867,7 +881,6 @@ const celebrities = [
   ],
 },
 
-  
 {
   id: 12,
   name: 'Oluchi Onweagba',
@@ -976,16 +989,14 @@ const celebrities = [
     'Place of Birth': 'Lagos, Nigeria',
     'Club Number': '45',
   },
-  
-updates: [
-  {
-    title: 'Permanent Transfer to Galatasaray',
-    date: '31 July 2025',
-    description:
-      'Galatasaray officially announced Victor Osimhen’s permanent transfer from Napoli, signing him to a four-year contract.',
-  },
-],
-
+  updates: [
+    {
+      title: 'Permanent Transfer to Galatasaray',
+      date: '31 July 2025',
+      description:
+        'Galatasaray officially announced Victor Osimhen’s permanent transfer from Napoli, signing him to a four-year contract.',
+    },
+  ],
   sources: [
     {
       title: 'UEFA — Victor Osimhen Player Profile',
@@ -1004,13 +1015,20 @@ updates: [
       url: 'https://www.fotmob.com/en-GB/players/687681/victor-osimhen',
     },
     {
-  title: 'Photograph: Ottomanor — Wikimedia Commons (CC0 1.0)',
-  url: 'https://commons.wikimedia.org/wiki/File:Osimhen30Sep2025.jpg',
-},
+      title: 'Galatasaray — Official Announcement of Osimhen Permanent Transfer',
+      url: 'https://www.galatasaray.org/en/haber/football/victor-osimhen-joins-galatasaray/58215'
+    },
+    {
+      title: 'Turkish Football Federation — Victor Osimhen Player Record',
+      url: 'https://www.tff.org/Default.aspx?kisiId=2690888&pageId=526'
+    },
+    {
+      title: 'Photograph: Ottomanor — Wikimedia Commons (CC0 1.0)',
+      url: 'https://commons.wikimedia.org/wiki/File:Osimhen30Sep2025.jpg',
+    },
   ],
 },
 
- 
 {
   id: 14,
   name: 'Asisat Oshoala',
@@ -1051,7 +1069,7 @@ updates: [
     '2015 — BBC Women’s Footballer of the Year',
     '2016 — FA Women’s Cup winner with Arsenal',
     '2017 and 2018 — Chinese Women’s Super League champion with Dalian Quanjian',
-    '2021, 2022 and 2023 — UEFA Women’s Champions League winner with Barcelona',
+    '2021 and 2023 — UEFA Women’s Champions League winner with Barcelona',
     '2019 — First African woman to score in a UEFA Women’s Champions League final',
     '2021 — First African woman to win the UEFA Women’s Champions League',
     '2022 — Primera División top scorer, winning the Pichichi Trophy',
@@ -1127,7 +1145,6 @@ updates: [
   ],
 },
 
- 
 {
   id: 15,
   name: 'Tobi Amusan',
@@ -1154,8 +1171,7 @@ updates: [
     '2022 — Set the 100m hurdles world record of 12.12 seconds in the World Championships semi-final',
     '2022 — Won the 100m hurdles gold medal at the Commonwealth Games in Birmingham',
     '2022 — Won the Diamond League 100m hurdles title for a second consecutive year',
-    '2023 — Won the African Games 100m hurdles title in Accra',
-    '2023 — Won the African Championships 100m hurdles title',
+    'March 2024 — Won the 100m hurdles title at the African Games in Accra',
     '2024 — Set an African and Nigerian indoor 60m hurdles record of 7.75 seconds',
     '2024 — Won the Diamond League 100m hurdles final in Brussels',
     '2024 — Represented Nigeria at the Paris Olympic Games',
@@ -1174,8 +1190,7 @@ updates: [
     '2022 — First Nigerian athlete to win a World Athletics Championships gold medal',
     '2022 — Former world record holder in the 100m hurdles with 12.12 seconds',
     '2022 — Commonwealth Games 100m hurdles gold medallist',
-    '2023 — African Games 100m hurdles gold medallist',
-    '2023 — African Championships 100m hurdles champion',
+    'March 2024 — African Games 100m hurdles gold medallist',
     '2024 — Set the African and Nigerian indoor 60m hurdles record of 7.75 seconds',
     '2025 — World Athletics Championships 100m hurdles silver medallist',
     '2026 — African Athletics Championships 100m hurdles gold medallist',
@@ -1246,7 +1261,6 @@ updates: [
   ],
 },
 
- 
 {
   id: 16,
   name: 'Anthony Joshua',
@@ -1293,7 +1307,7 @@ updates: [
     '2019 — Regained the unified heavyweight championships after defeating Andy Ruiz Jr.',
     'Became a two-time unified heavyweight world champion',
     'Held the IBF, WBA, WBO and IBO heavyweight championships during his professional career',
-    '2022 — Received the national honour of Officer of the Order of the British Empire (OBE)',
+    '2018 — Appointed Officer of the Order of the British Empire (OBE)',
     '2025 — Defeated Jake Paul in a high-profile crossover boxing event',
     '2026 — Improved his professional record to 30 wins, 4 losses and 27 knockouts after defeating Kristian Prenga',
   ],
@@ -1361,13 +1375,12 @@ updates: [
       title: 'The Guardian — Fury vs Joshua Fight Announcement',
       url: 'https://www.theguardian.com/sport/2026/sep/24/tyson-fury-anthony-joshua-cardiff-principality-stadium-december-boxing'
     },
+    {
+      title: 'GOV.UK — Anthony Joshua appointed OBE in 2018',
+      url: 'https://www.gov.uk/government/news/new-year-honours-list-2018'
+    },
   ],
 },
-
-
-
-
-
 ].map((celebrity) => ({
   ...celebrity,
   image: celebrity.image ?? '',
