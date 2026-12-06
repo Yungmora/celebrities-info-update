@@ -51,11 +51,37 @@ function App() {
           <span>INFO UPDATE</span>
         </a>
 
-        <nav>
-          <a href="#home">Home</a>
-          <a href="#explore">Explore</a>
-          <a href="#about">About</a>
-        </nav>
+       <nav>
+  <a
+    href="#home"
+    onClick={() => {
+      setSelectedCelebrity(null)
+      setSearchTerm('')
+    }}
+  >
+    Home
+  </a>
+
+  <a
+    href="#explore"
+    onClick={() => {
+      setSelectedCelebrity(null)
+      setSearchTerm('')
+    }}
+  >
+    Explore
+  </a>
+
+  <a
+    href="#about"
+    onClick={() => {
+      setSelectedCelebrity(null)
+      setSearchTerm('')
+    }}
+  >
+    About
+  </a>
+</nav>
       </header>
 
       <main>
